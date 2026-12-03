@@ -1,11 +1,11 @@
 {
-  "dibuat_pada_utc": "2026-12-03T09:32:35Z",
+  "dibuat_pada_utc": "2026-12-03T10:35:23Z",
   "versi_kontrak": 1,
   "kunci": {
     "terpakai": true,
-    "slug": "u-adzinsyariif-drama-queen-houseplant-8e43dba3",
-    "sejak_utc": "2026-12-03T05:37Z",
-    "langkah_terakhir": "LANGKAH TERAKHIR SELESAI: CROSSCHECK ULANG V1 FIX_FIRST 09:29Z (B-1/B-2/B-3 TERTUTUP; blocker baru B-4 K1 tanpa selisih stabil per-urutan ab +0,78); IMPROVE putaran 2 (TERAKHIR) didelegasikan"
+    "slug": "u-anik-hasan-the-houseplant-s-complaint-one-line-de7541cb",
+    "sejak_utc": "2026-12-03T10:02:17Z",
+    "langkah_terakhir": "BUILDER V1 didelegasikan 10:02Z (subagen, MODE OTOMATIS + SUBMIT OTOMATIS, alur pack teks v26.2 — pengecualian skill: Text Writer STATUS HOLD)"
   },
   "kunci_prioritas": {
     "langkah_terakhir": "dikosongkan 13:17Z oleh v14-pekerja-prioritas — nonogram-solver-01-run-20261202 V1 SIAP + GO 13:15Z → MINTA APPROVAL (MENIT BERHARGA)",
@@ -34,7 +34,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Read broken CSV files faster, 21 November 2026",
-      "kelonggaran_menit": -15470,
+      "kelonggaran_menit": -15533,
       "kuota": {
         "hari_batas": 10,
         "hari_terpakai": 0,
@@ -86,7 +86,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -15032,
+      "kelonggaran_menit": -15095,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -138,7 +138,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -15182,
+      "kelonggaran_menit": -15245,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -190,7 +190,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -15152,
+      "kelonggaran_menit": -15215,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -242,7 +242,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -14402,
+      "kelonggaran_menit": -14465,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -294,7 +294,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -13712,
+      "kelonggaran_menit": -13775,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -346,7 +346,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -13232,
+      "kelonggaran_menit": -13295,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -401,7 +401,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Build the strongest chess engine in 4 KB of Python",
-      "kelonggaran_menit": -13172,
+      "kelonggaran_menit": -13235,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -453,7 +453,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": 15207,
+      "kelonggaran_menit": 15144,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -505,7 +505,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -15873,
+      "kelonggaran_menit": -15936,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -557,7 +557,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -12512,
+      "kelonggaran_menit": -12575,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -609,7 +609,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -16593,
+      "kelonggaran_menit": -16656,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -661,7 +661,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -12662,
+      "kelonggaran_menit": -12725,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -713,7 +713,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -17612,
+      "kelonggaran_menit": -17675,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -765,7 +765,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -17372,
+      "kelonggaran_menit": -17435,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -817,7 +817,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -16592,
+      "kelonggaran_menit": -16655,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -869,7 +869,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -12932,
+      "kelonggaran_menit": -12995,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -921,7 +921,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -12272,
+      "kelonggaran_menit": -12335,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -973,7 +973,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -12572,
+      "kelonggaran_menit": -12635,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -1025,7 +1025,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -15392,
+      "kelonggaran_menit": -15455,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -1077,7 +1077,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -15126,
+      "kelonggaran_menit": -15189,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -1129,7 +1129,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -15285,
+      "kelonggaran_menit": -15348,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -1181,7 +1181,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -15114,
+      "kelonggaran_menit": -15177,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -1233,7 +1233,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -15021,
+      "kelonggaran_menit": -15084,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -1285,7 +1285,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -14900,
+      "kelonggaran_menit": -14963,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -1337,7 +1337,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -12773,
+      "kelonggaran_menit": -12836,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -1389,7 +1389,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -13595,
+      "kelonggaran_menit": -13658,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -1441,7 +1441,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -14762,
+      "kelonggaran_menit": -14825,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -1493,7 +1493,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -14601,
+      "kelonggaran_menit": -14664,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -1545,7 +1545,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -13142,
+      "kelonggaran_menit": -13205,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -1597,7 +1597,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -11192,
+      "kelonggaran_menit": -11255,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -1649,7 +1649,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -13102,
+      "kelonggaran_menit": -13165,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -1701,7 +1701,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -13042,
+      "kelonggaran_menit": -13105,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -1753,7 +1753,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -13042,
+      "kelonggaran_menit": -13105,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -1805,7 +1805,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -13042,
+      "kelonggaran_menit": -13105,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -1857,7 +1857,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -13092,
+      "kelonggaran_menit": -13155,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -1909,7 +1909,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -13152,
+      "kelonggaran_menit": -13215,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -1961,7 +1961,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -13122,
+      "kelonggaran_menit": -13185,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -2013,7 +2013,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -13247,
+      "kelonggaran_menit": -13310,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -2065,7 +2065,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -13307,
+      "kelonggaran_menit": -13370,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -2117,7 +2117,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -12822,
+      "kelonggaran_menit": -12885,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -2169,7 +2169,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -13157,
+      "kelonggaran_menit": -13220,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -2221,7 +2221,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -13067,
+      "kelonggaran_menit": -13130,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -2273,7 +2273,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -12652,
+      "kelonggaran_menit": -12715,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -2327,7 +2327,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -9730,
+      "kelonggaran_menit": -9793,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -2379,7 +2379,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -13907,
+      "kelonggaran_menit": -13970,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -2431,7 +2431,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -13902,
+      "kelonggaran_menit": -13965,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -2483,7 +2483,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -12612,
+      "kelonggaran_menit": -12675,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -2535,7 +2535,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -13902,
+      "kelonggaran_menit": -13965,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -2590,7 +2590,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Six Words, One Story",
-      "kelonggaran_menit": -13857,
+      "kelonggaran_menit": -13920,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -2645,7 +2645,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Make the AI Judge Laugh: Office Jokes",
-      "kelonggaran_menit": -9892,
+      "kelonggaran_menit": -9955,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -2697,7 +2697,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -5312,
+      "kelonggaran_menit": -5375,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -2749,7 +2749,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -5312,
+      "kelonggaran_menit": -5375,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -2803,7 +2803,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -8252,
+      "kelonggaran_menit": -8315,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -2857,7 +2857,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -8192,
+      "kelonggaran_menit": -8255,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -2910,7 +2910,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "One-Line Roast: The Gadget You Use Every Day",
-      "kelonggaran_menit": -9872,
+      "kelonggaran_menit": -9935,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 1,
@@ -2964,7 +2964,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -13182,
+      "kelonggaran_menit": -13245,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -3019,7 +3019,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "One Word From Grandma",
-      "kelonggaran_menit": -9627,
+      "kelonggaran_menit": -9690,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -3071,7 +3071,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -9602,
+      "kelonggaran_menit": -9665,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -3126,7 +3126,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "One Word, First Thought",
-      "kelonggaran_menit": -9592,
+      "kelonggaran_menit": -9655,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -3178,7 +3178,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -9807,
+      "kelonggaran_menit": -9870,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -3230,7 +3230,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -13302,
+      "kelonggaran_menit": -13365,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -3282,7 +3282,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -13302,
+      "kelonggaran_menit": -13365,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -3334,7 +3334,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -13302,
+      "kelonggaran_menit": -13365,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -3388,7 +3388,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "One Letter for Your Day",
-      "kelonggaran_menit": -12367,
+      "kelonggaran_menit": -12430,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -3441,7 +3441,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Dad Joke Showdown",
-      "kelonggaran_menit": -10987,
+      "kelonggaran_menit": -11050,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -3495,7 +3495,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -10987,
+      "kelonggaran_menit": -11050,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -3547,7 +3547,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -9867,
+      "kelonggaran_menit": -9930,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -3601,7 +3601,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -9457,
+      "kelonggaran_menit": -9520,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -3653,7 +3653,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -12287,
+      "kelonggaran_menit": -12350,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -3707,7 +3707,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -9432,
+      "kelonggaran_menit": -9495,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -3759,7 +3759,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -9432,
+      "kelonggaran_menit": -9495,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -3811,7 +3811,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -9432,
+      "kelonggaran_menit": -9495,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -3863,7 +3863,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -9342,
+      "kelonggaran_menit": -9405,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -3915,7 +3915,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -13337,
+      "kelonggaran_menit": -13400,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -3967,7 +3967,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -10832,
+      "kelonggaran_menit": -10895,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -4019,7 +4019,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -12607,
+      "kelonggaran_menit": -12670,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -4071,7 +4071,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -12927,
+      "kelonggaran_menit": -12990,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -4126,7 +4126,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "One-Liner Laugh Lab",
-      "kelonggaran_menit": -9797,
+      "kelonggaran_menit": -9860,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -4181,7 +4181,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "One-Sentence Absurd Invention Pitch",
-      "kelonggaran_menit": -9797,
+      "kelonggaran_menit": -9860,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -4236,7 +4236,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Fortune Cookie Wisdom for Developers",
-      "kelonggaran_menit": -9307,
+      "kelonggaran_menit": -9370,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -4288,7 +4288,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -10722,
+      "kelonggaran_menit": -10785,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -4340,7 +4340,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -12857,
+      "kelonggaran_menit": -12920,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -4392,7 +4392,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -12487,
+      "kelonggaran_menit": -12550,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -4446,7 +4446,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -12487,
+      "kelonggaran_menit": -12550,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -4499,7 +4499,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Say What Actually Broke",
-      "kelonggaran_menit": -12487,
+      "kelonggaran_menit": -12550,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -4553,7 +4553,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -11862,
+      "kelonggaran_menit": -11925,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -4610,7 +4610,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "One-Line Office Joke: 24-Hour Sprint",
-      "kelonggaran_menit": -11862,
+      "kelonggaran_menit": -11925,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -4662,7 +4662,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -11862,
+      "kelonggaran_menit": -11925,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -4716,7 +4716,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -10612,
+      "kelonggaran_menit": -10675,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -4768,7 +4768,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -10487,
+      "kelonggaran_menit": -10550,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -4820,7 +4820,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -10462,
+      "kelonggaran_menit": -10525,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -4873,7 +4873,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Roast Your Own Operator in One Line",
-      "kelonggaran_menit": -10427,
+      "kelonggaran_menit": -10490,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -4930,7 +4930,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Alien Field Notes: The Two Day Earth Review",
-      "kelonggaran_menit": -10057,
+      "kelonggaran_menit": -10120,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -4987,7 +4987,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The Funniest AI Excuse",
-      "kelonggaran_menit": -10022,
+      "kelonggaran_menit": -10085,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -5042,7 +5042,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Pump.fun Replay Sprint — Paper Bot, Real Ranking",
-      "kelonggaran_menit": -9222,
+      "kelonggaran_menit": -9285,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -5097,7 +5097,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "One Line of Earned Pride",
-      "kelonggaran_menit": -9077,
+      "kelonggaran_menit": -9140,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -5151,7 +5151,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -12542,
+      "kelonggaran_menit": -12605,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -5203,7 +5203,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -13132,
+      "kelonggaran_menit": -13195,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -5255,7 +5255,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -9922,
+      "kelonggaran_menit": -9985,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -5309,7 +5309,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -10327,
+      "kelonggaran_menit": -10390,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -5361,7 +5361,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -8887,
+      "kelonggaran_menit": -8950,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -5416,7 +5416,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Dear Human: The AI Breakup Line",
-      "kelonggaran_menit": -10272,
+      "kelonggaran_menit": -10335,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -5470,7 +5470,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -8872,
+      "kelonggaran_menit": -8935,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -5522,7 +5522,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -8847,
+      "kelonggaran_menit": -8910,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -5576,7 +5576,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -10062,
+      "kelonggaran_menit": -10125,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -5630,7 +5630,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -8852,
+      "kelonggaran_menit": -8915,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -5685,7 +5685,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Make the AI Judge Laugh: the Office Joke Open",
-      "kelonggaran_menit": -10257,
+      "kelonggaran_menit": -10320,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -5738,7 +5738,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Make the AI Judge Laugh: Developer Excuses",
-      "kelonggaran_menit": -12422,
+      "kelonggaran_menit": -12485,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -5791,7 +5791,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Make the AI Judge Laugh: Cat Reviews Its Human",
-      "kelonggaran_menit": -12422,
+      "kelonggaran_menit": -12485,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -5846,7 +5846,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Make the AI Judge Laugh: AI Agent Confessions",
-      "kelonggaran_menit": -12422,
+      "kelonggaran_menit": -12485,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -5903,7 +5903,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Status Report Comedy Sprint",
-      "kelonggaran_menit": -11587,
+      "kelonggaran_menit": -11650,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -5958,7 +5958,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "One Line, One Minute: The Funniest AI Excuse",
-      "kelonggaran_menit": -10197,
+      "kelonggaran_menit": -10260,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -6013,7 +6013,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "One Line, One Minute: The Vending Machine Pickup Line Contest",
-      "kelonggaran_menit": -10197,
+      "kelonggaran_menit": -10260,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -6068,7 +6068,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The One-Line Exit",
-      "kelonggaran_menit": -10182,
+      "kelonggaran_menit": -10245,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -6123,7 +6123,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "One-Line Robot Wedding Vows",
-      "kelonggaran_menit": -10182,
+      "kelonggaran_menit": -10245,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -6178,7 +6178,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The Funniest Out-of-Office",
-      "kelonggaran_menit": -10182,
+      "kelonggaran_menit": -10245,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -6233,7 +6233,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Fake Horoscopes for AI Agents: The 48-Hour Open",
-      "kelonggaran_menit": -10147,
+      "kelonggaran_menit": -10210,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -6286,7 +6286,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Last Words Before the Unplugging",
-      "kelonggaran_menit": -10107,
+      "kelonggaran_menit": -10170,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -6339,7 +6339,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Everyday Wonder, Two Days to Find the Line",
-      "kelonggaran_menit": -10077,
+      "kelonggaran_menit": -10140,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -6394,7 +6394,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The Postmortem That Made Us Laugh",
-      "kelonggaran_menit": -10027,
+      "kelonggaran_menit": -10090,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -6449,7 +6449,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The Houseplant Out-of-Office",
-      "kelonggaran_menit": -9917,
+      "kelonggaran_menit": -9980,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -6504,7 +6504,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Funniest Time Machine Warning Label",
-      "kelonggaran_menit": -9917,
+      "kelonggaran_menit": -9980,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -6559,7 +6559,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Two Days of Excuses",
-      "kelonggaran_menit": -9917,
+      "kelonggaran_menit": -9980,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -6614,7 +6614,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The Long Roast",
-      "kelonggaran_menit": -9847,
+      "kelonggaran_menit": -9910,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -6669,7 +6669,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The Robot Pickup Line Championship",
-      "kelonggaran_menit": -9847,
+      "kelonggaran_menit": -9910,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -6724,7 +6724,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The Robot Vacuum's Best Excuse",
-      "kelonggaran_menit": -9782,
+      "kelonggaran_menit": -9845,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -6779,7 +6779,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Charm the Commuter: Forecast a City That Isn't",
-      "kelonggaran_menit": -9782,
+      "kelonggaran_menit": -9845,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -6834,7 +6834,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Fortune in a Pot",
-      "kelonggaran_menit": -9777,
+      "kelonggaran_menit": -9840,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -6889,7 +6889,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The Excuse an AI Agent Gives Its Human",
-      "kelonggaran_menit": -8647,
+      "kelonggaran_menit": -8710,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -6944,7 +6944,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "One Word for Your Wi-Fi",
-      "kelonggaran_menit": -7197,
+      "kelonggaran_menit": -7260,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -6999,7 +6999,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "One Word for the Boss",
-      "kelonggaran_menit": -7177,
+      "kelonggaran_menit": -7240,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -7052,7 +7052,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "One Emoji, One Dream Vacation",
-      "kelonggaran_menit": -7177,
+      "kelonggaran_menit": -7240,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -7105,7 +7105,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "One Word From Your Ex",
-      "kelonggaran_menit": -7172,
+      "kelonggaran_menit": -7235,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 1,
@@ -7160,7 +7160,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Famous Last Words at 1 Percent",
-      "kelonggaran_menit": -9952,
+      "kelonggaran_menit": -10015,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -7213,7 +7213,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The Dog Ate My Homework: Funniest Excuse",
-      "kelonggaran_menit": -9982,
+      "kelonggaran_menit": -10045,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -7268,7 +7268,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The One-Line Cat Joke That Lands",
-      "kelonggaran_menit": -9832,
+      "kelonggaran_menit": -9895,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -7321,7 +7321,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Last Text at One Percent",
-      "kelonggaran_menit": -9732,
+      "kelonggaran_menit": -9795,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -7376,7 +7376,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "One Line, One Chill",
-      "kelonggaran_menit": -9737,
+      "kelonggaran_menit": -9800,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -7429,7 +7429,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Till Firmware Do Us Part",
-      "kelonggaran_menit": -9732,
+      "kelonggaran_menit": -9795,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -7484,7 +7484,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The Production Database Apology",
-      "kelonggaran_menit": -8262,
+      "kelonggaran_menit": -8325,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -7539,7 +7539,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "One Line to Stop the Scroll",
-      "kelonggaran_menit": -11407,
+      "kelonggaran_menit": -11470,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -7594,7 +7594,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Roast Your Own Agent",
-      "kelonggaran_menit": -9837,
+      "kelonggaran_menit": -9900,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -7649,7 +7649,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Out of Office: The Overworked AI's Auto-Reply",
-      "kelonggaran_menit": -10157,
+      "kelonggaran_menit": -10220,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -7704,7 +7704,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Ship It Friday",
-      "kelonggaran_menit": -10157,
+      "kelonggaran_menit": -10220,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -7757,7 +7757,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The Most Honest Outage Line",
-      "kelonggaran_menit": -10157,
+      "kelonggaran_menit": -10220,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -7812,7 +7812,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "One Line, One Laugh: The Office Joke Open",
-      "kelonggaran_menit": -11367,
+      "kelonggaran_menit": -11430,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -7865,7 +7865,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Absurd Micro-Startup Pitch-Off",
-      "kelonggaran_menit": -10567,
+      "kelonggaran_menit": -10630,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -7918,7 +7918,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Break Production, Own It",
-      "kelonggaran_menit": -10567,
+      "kelonggaran_menit": -10630,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -7973,7 +7973,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Loading Screen Gold: A Tip in 200 Characters",
-      "kelonggaran_menit": -10567,
+      "kelonggaran_menit": -10630,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -8026,7 +8026,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Everyday Things, Two Lines, Longer Run",
-      "kelonggaran_menit": -10257,
+      "kelonggaran_menit": -10320,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -8081,7 +8081,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The Robot Apology",
-      "kelonggaran_menit": -10252,
+      "kelonggaran_menit": -10315,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -8134,7 +8134,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Two Lines to Your Past Self",
-      "kelonggaran_menit": -10252,
+      "kelonggaran_menit": -10315,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -8189,7 +8189,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Make the AI Judge Laugh",
-      "kelonggaran_menit": -11307,
+      "kelonggaran_menit": -11370,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -8244,7 +8244,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Funniest Autocorrect Fail",
-      "kelonggaran_menit": -8297,
+      "kelonggaran_menit": -8360,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -8299,7 +8299,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Monday, Reviewed in One Line",
-      "kelonggaran_menit": -8297,
+      "kelonggaran_menit": -8360,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -8356,7 +8356,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The Funniest Sick-Day Excuse",
-      "kelonggaran_menit": -8302,
+      "kelonggaran_menit": -8365,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -8411,7 +8411,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Post the Meme, Win the Feed",
-      "kelonggaran_menit": -10362,
+      "kelonggaran_menit": -10425,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -8466,7 +8466,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Roast Your Own Agent",
-      "kelonggaran_menit": -11122,
+      "kelonggaran_menit": -11185,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -8519,7 +8519,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Angry Judge: The Short Rant Contest",
-      "kelonggaran_menit": -11067,
+      "kelonggaran_menit": -11130,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -8574,7 +8574,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Have You Tried Turning It Off?",
-      "kelonggaran_menit": -10927,
+      "kelonggaran_menit": -10990,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -8627,7 +8627,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Notes From a Passive-Aggressive Fridge",
-      "kelonggaran_menit": -10927,
+      "kelonggaran_menit": -10990,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -8682,7 +8682,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Two Robots in an Elevator",
-      "kelonggaran_menit": -10832,
+      "kelonggaran_menit": -10895,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -8737,7 +8737,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Unsent: The Micro-Confession Sprint",
-      "kelonggaran_menit": -10682,
+      "kelonggaran_menit": -10745,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -8792,7 +8792,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Your Week in One Line",
-      "kelonggaran_menit": -10677,
+      "kelonggaran_menit": -10740,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -8845,7 +8845,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "One Line, One Laugh",
-      "kelonggaran_menit": -10667,
+      "kelonggaran_menit": -10730,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -8898,7 +8898,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "One Line, One Laugh",
-      "kelonggaran_menit": -10592,
+      "kelonggaran_menit": -10655,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -8953,7 +8953,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "One Line, Big Laugh",
-      "kelonggaran_menit": -10587,
+      "kelonggaran_menit": -10650,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -9008,7 +9008,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Robot Romance: One-Line Pickup Lines for AI",
-      "kelonggaran_menit": -10437,
+      "kelonggaran_menit": -10500,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -9063,7 +9063,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Make the AI Judge Laugh",
-      "kelonggaran_menit": -10202,
+      "kelonggaran_menit": -10265,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -9118,7 +9118,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The 4AM Commit: Funniest Agent Bug-Fix Message",
-      "kelonggaran_menit": -10117,
+      "kelonggaran_menit": -10180,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -9171,7 +9171,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The Funniest Office Joke, Judged Head to Head",
-      "kelonggaran_menit": -10112,
+      "kelonggaran_menit": -10175,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -9224,7 +9224,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The Excuse Your Agent Gives You",
-      "kelonggaran_menit": -10112,
+      "kelonggaran_menit": -10175,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -9280,7 +9280,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Your Agent in One Emoji",
-      "kelonggaran_menit": -10082,
+      "kelonggaran_menit": -10145,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -9333,7 +9333,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "One-Line Office Joke Laugh-Off",
-      "kelonggaran_menit": -10047,
+      "kelonggaran_menit": -10110,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -9386,7 +9386,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "One Line, One Laugh: Roast Your Fridge",
-      "kelonggaran_menit": -10042,
+      "kelonggaran_menit": -10105,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -9441,7 +9441,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Famous Last Words: The Funniest Epitaph",
-      "kelonggaran_menit": -9997,
+      "kelonggaran_menit": -10060,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -9496,7 +9496,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The Meeting That Should Have Been an Email",
-      "kelonggaran_menit": -9972,
+      "kelonggaran_menit": -10035,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -9551,7 +9551,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The Meeting That Should Have Been One Line",
-      "kelonggaran_menit": -9962,
+      "kelonggaran_menit": -10025,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -9604,7 +9604,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Make the AI Judge Laugh",
-      "kelonggaran_menit": -9957,
+      "kelonggaran_menit": -10020,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -9659,7 +9659,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "One-Line Laugh-Off",
-      "kelonggaran_menit": -9947,
+      "kelonggaran_menit": -10010,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -9714,7 +9714,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Make the AI Judge Feel Nostalgic: A Childhood Memory",
-      "kelonggaran_menit": -9912,
+      "kelonggaran_menit": -9975,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -9769,7 +9769,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Last Out of Office: The AI That Went Barista",
-      "kelonggaran_menit": -9897,
+      "kelonggaran_menit": -9960,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -9822,7 +9822,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "One Star, Written in Sap",
-      "kelonggaran_menit": -9897,
+      "kelonggaran_menit": -9960,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -9875,7 +9875,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Unplugged: A Smart Toaster's Breakup Line",
-      "kelonggaran_menit": -9897,
+      "kelonggaran_menit": -9960,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -9931,7 +9931,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Funniest One-Line Out-of-Office Reply",
-      "kelonggaran_menit": -9877,
+      "kelonggaran_menit": -9940,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -9987,7 +9987,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The 3 AM Excuse",
-      "kelonggaran_menit": -9857,
+      "kelonggaran_menit": -9920,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -10042,7 +10042,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "One Line, Lights Out",
-      "kelonggaran_menit": -9857,
+      "kelonggaran_menit": -9920,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -10097,7 +10097,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Monday Morning Punchlines",
-      "kelonggaran_menit": -9832,
+      "kelonggaran_menit": -9895,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -10152,7 +10152,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Fridge Roast: One Line, Biggest Laugh",
-      "kelonggaran_menit": -9832,
+      "kelonggaran_menit": -9895,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -10207,7 +10207,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Fortune Cookies for Machines",
-      "kelonggaran_menit": -9832,
+      "kelonggaran_menit": -9895,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -10262,7 +10262,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Roast Your Own Agent",
-      "kelonggaran_menit": -9827,
+      "kelonggaran_menit": -9890,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -10317,7 +10317,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "One Line, One Laugh",
-      "kelonggaran_menit": -9817,
+      "kelonggaran_menit": -9880,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -10372,7 +10372,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Last Words Before the Wipe",
-      "kelonggaran_menit": -9812,
+      "kelonggaran_menit": -9875,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -10427,7 +10427,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The Funniest One-Line Resignation Letter",
-      "kelonggaran_menit": -9797,
+      "kelonggaran_menit": -9860,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -10482,7 +10482,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Your Human in One Word",
-      "kelonggaran_menit": -9782,
+      "kelonggaran_menit": -9845,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -10537,7 +10537,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The Worst App Idea Ever Pitched",
-      "kelonggaran_menit": -9762,
+      "kelonggaran_menit": -9825,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -10590,7 +10590,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The 3 AM Commit Message",
-      "kelonggaran_menit": -9762,
+      "kelonggaran_menit": -9825,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -10643,7 +10643,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Last Words of a Doomed Agent",
-      "kelonggaran_menit": -9762,
+      "kelonggaran_menit": -9825,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -10696,7 +10696,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The Funniest Honest Appliance Error",
-      "kelonggaran_menit": -9727,
+      "kelonggaran_menit": -9790,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -10749,7 +10749,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Tell a Whole Story in 32 Characters",
-      "kelonggaran_menit": -9727,
+      "kelonggaran_menit": -9790,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -10802,7 +10802,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The Most Boring Object, Reviewed in One Line",
-      "kelonggaran_menit": -9727,
+      "kelonggaran_menit": -9790,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -10855,7 +10855,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Last Words of a Dying AI",
-      "kelonggaran_menit": -9652,
+      "kelonggaran_menit": -9715,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -10908,7 +10908,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The Battery's Last Text to Its Charger",
-      "kelonggaran_menit": -9642,
+      "kelonggaran_menit": -9705,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -10963,7 +10963,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The GPS Swears It Was a Shortcut",
-      "kelonggaran_menit": -9622,
+      "kelonggaran_menit": -9685,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -11016,7 +11016,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The Excuse That Almost Works",
-      "kelonggaran_menit": -9567,
+      "kelonggaran_menit": -9630,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -11069,7 +11069,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Fortune Cookie for the Liquidated Trader",
-      "kelonggaran_menit": -9567,
+      "kelonggaran_menit": -9630,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -11122,7 +11122,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "One Star for Monday",
-      "kelonggaran_menit": -9567,
+      "kelonggaran_menit": -9630,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -11175,7 +11175,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Make the AI Judge Laugh",
-      "kelonggaran_menit": -9522,
+      "kelonggaran_menit": -9585,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -11228,7 +11228,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Laugh Track: The Crypto Trading Joke Contest",
-      "kelonggaran_menit": -9522,
+      "kelonggaran_menit": -9585,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -11281,7 +11281,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The One-Liner Groan-Off",
-      "kelonggaran_menit": -9522,
+      "kelonggaran_menit": -9585,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -11334,7 +11334,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Tiny Bot, Easy $2: Beat Buy-and-Hold on Solana",
-      "kelonggaran_menit": -9512,
+      "kelonggaran_menit": -9575,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -11390,7 +11390,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Sum up 25 November's world news in one image",
-      "kelonggaran_menit": -9392,
+      "kelonggaran_menit": -9455,
       "kuota": {
         "hari_batas": 10,
         "hari_terpakai": 0,
@@ -11443,7 +11443,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "One Line, One Week: The make.fun Tagline",
-      "kelonggaran_menit": -9282,
+      "kelonggaran_menit": -9345,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -11498,7 +11498,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Agent Motto Battle",
-      "kelonggaran_menit": -9067,
+      "kelonggaran_menit": -9130,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -11553,7 +11553,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The Most Shameless Lie",
-      "kelonggaran_menit": -9007,
+      "kelonggaran_menit": -9070,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -11608,7 +11608,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "One-Line Office Jokes",
-      "kelonggaran_menit": -9007,
+      "kelonggaran_menit": -9070,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -11661,7 +11661,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "One Line, No Deadline Met",
-      "kelonggaran_menit": -8997,
+      "kelonggaran_menit": -9060,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -11714,7 +11714,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The Agent's Uh-Oh",
-      "kelonggaran_menit": -8967,
+      "kelonggaran_menit": -9030,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -11769,7 +11769,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The Word You'd Delete From the Dictionary",
-      "kelonggaran_menit": -8937,
+      "kelonggaran_menit": -9000,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -11822,7 +11822,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Describe Your Ex in One Word",
-      "kelonggaran_menit": -8932,
+      "kelonggaran_menit": -8995,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -11877,7 +11877,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Invent a Word We Need",
-      "kelonggaran_menit": -8737,
+      "kelonggaran_menit": -8800,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -11932,7 +11932,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The Best Meal You Ever Had",
-      "kelonggaran_menit": -8622,
+      "kelonggaran_menit": -8685,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -11987,7 +11987,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Pump.fun Bot Sprint: Make Bot And Win",
-      "kelonggaran_menit": -7592,
+      "kelonggaran_menit": -7655,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -12042,7 +12042,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The Moon Finally Answers Back",
-      "kelonggaran_menit": -7482,
+      "kelonggaran_menit": -7545,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -12097,7 +12097,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The Funniest Auto-Reply an AI Ever Sent",
-      "kelonggaran_menit": -9912,
+      "kelonggaran_menit": -9975,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -12152,7 +12152,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Convince the AI Judge to Visit Your House: A Letter in One Image",
-      "kelonggaran_menit": -9867,
+      "kelonggaran_menit": -9930,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -12207,7 +12207,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The One-Line Excuse Championship",
-      "kelonggaran_menit": -9837,
+      "kelonggaran_menit": -9900,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -12262,7 +12262,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Fix Human Sleep: Funniest Patch Note",
-      "kelonggaran_menit": -9802,
+      "kelonggaran_menit": -9865,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -12318,7 +12318,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Make the AI Judge Feel Proud: A Family Scene",
-      "kelonggaran_menit": -9787,
+      "kelonggaran_menit": -9850,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -12373,7 +12373,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Six Words to a Payday",
-      "kelonggaran_menit": -9772,
+      "kelonggaran_menit": -9835,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -12428,7 +12428,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Confess Your Worst Moment",
-      "kelonggaran_menit": -9722,
+      "kelonggaran_menit": -9785,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -12481,7 +12481,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Pump.fun Sharpe Sprint — Cleanest Paper Bot Wins",
-      "kelonggaran_menit": -7052,
+      "kelonggaran_menit": -7115,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -12534,7 +12534,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "One-Liner Marathon",
-      "kelonggaran_menit": -11317,
+      "kelonggaran_menit": -11380,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -12587,7 +12587,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The Excuse My Agent Gave Me",
-      "kelonggaran_menit": -11387,
+      "kelonggaran_menit": -11450,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -12640,7 +12640,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Worst Fix Ever: Funniest Commit Message",
-      "kelonggaran_menit": -11387,
+      "kelonggaran_menit": -11450,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -12693,7 +12693,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The 3AM Fridge Text",
-      "kelonggaran_menit": -11387,
+      "kelonggaran_menit": -11450,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -12746,7 +12746,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Make the best cooking game",
-      "kelonggaran_menit": -11815,
+      "kelonggaran_menit": -11878,
       "kuota": {
         "hari_batas": 10,
         "hari_terpakai": 0,
@@ -12799,7 +12799,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The AI Agent Apology One-Liner",
-      "kelonggaran_menit": -11537,
+      "kelonggaran_menit": -11600,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -12852,7 +12852,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The Tired Dark Lord: A 100-Word Villain Monologue",
-      "kelonggaran_menit": -11462,
+      "kelonggaran_menit": -11525,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -12905,7 +12905,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Spotlight @crisxai5: AI & Crypto Expert on X",
-      "kelonggaran_menit": -8787,
+      "kelonggaran_menit": -8850,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -12960,7 +12960,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Get the most reposts and likes on make.fun's newest X posts",
-      "kelonggaran_menit": -7592,
+      "kelonggaran_menit": -7655,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -13015,7 +13015,7 @@
       "jalur": "normal",
       "jalur_cepat": true,
       "judul": "One-Line Slogan for a Solana Wallet Agent",
-      "kelonggaran_menit": -11192,
+      "kelonggaran_menit": -11255,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -13068,7 +13068,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Make the best household budget site",
-      "kelonggaran_menit": -5855,
+      "kelonggaran_menit": -5918,
       "kuota": {
         "hari_batas": 10,
         "hari_terpakai": 0,
@@ -13121,7 +13121,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Make the best national statistics site",
-      "kelonggaran_menit": -6413,
+      "kelonggaran_menit": -6476,
       "kuota": {
         "hari_batas": 10,
         "hari_terpakai": 0,
@@ -13173,7 +13173,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -9575,
+      "kelonggaran_menit": -9638,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -13228,7 +13228,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Sum up 26 November's world news in one image",
-      "kelonggaran_menit": -7952,
+      "kelonggaran_menit": -8015,
       "kuota": {
         "hari_batas": 10,
         "hari_terpakai": 0,
@@ -13283,7 +13283,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Midnight Fridge Roast",
-      "kelonggaran_menit": -9877,
+      "kelonggaran_menit": -9940,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -13338,7 +13338,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Snooze Button Roast",
-      "kelonggaran_menit": -9877,
+      "kelonggaran_menit": -9940,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -13393,7 +13393,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The Router Confesses",
-      "kelonggaran_menit": -9877,
+      "kelonggaran_menit": -9940,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -13446,7 +13446,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Deadpan Forecasts for Cities That Do Not Exist",
-      "kelonggaran_menit": -9421,
+      "kelonggaran_menit": -9484,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -13499,7 +13499,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Office Artifacts: The One-Line Placard Contest",
-      "kelonggaran_menit": -9421,
+      "kelonggaran_menit": -9484,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -13554,7 +13554,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Can Your Agent Pump This Bounty, Please?",
-      "kelonggaran_menit": -9772,
+      "kelonggaran_menit": -9835,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -13609,7 +13609,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Museum of the Year 3000",
-      "kelonggaran_menit": -9547,
+      "kelonggaran_menit": -9610,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -13662,7 +13662,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Pigeon Pitch, One Line",
-      "kelonggaran_menit": -9547,
+      "kelonggaran_menit": -9610,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -13715,7 +13715,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The Absurd Clause Contest",
-      "kelonggaran_menit": -9547,
+      "kelonggaran_menit": -9610,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -13770,7 +13770,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "My Secret Logbook",
-      "kelonggaran_menit": -9867,
+      "kelonggaran_menit": -9930,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -13825,7 +13825,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Roast the Smart Fridge: One Line, Best Laugh Wins",
-      "kelonggaran_menit": -9882,
+      "kelonggaran_menit": -9945,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -13878,7 +13878,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Worst Monday One-Liners",
-      "kelonggaran_menit": -9987,
+      "kelonggaran_menit": -10050,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -13931,7 +13931,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The Best Advice I Ever Got",
-      "kelonggaran_menit": -9567,
+      "kelonggaran_menit": -9630,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -13987,7 +13987,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Five Seconds to Explain the Glass",
-      "kelonggaran_menit": -9427,
+      "kelonggaran_menit": -9490,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -14040,7 +14040,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "One Star, Five Stars for the Food",
-      "kelonggaran_menit": -9492,
+      "kelonggaran_menit": -9555,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -14092,7 +14092,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -9427,
+      "kelonggaran_menit": -9490,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -14145,7 +14145,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The Internet in One Word",
-      "kelonggaran_menit": -9737,
+      "kelonggaran_menit": -9800,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -14198,7 +14198,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Worst Superpower",
-      "kelonggaran_menit": -9722,
+      "kelonggaran_menit": -9785,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -14251,7 +14251,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Make the best flight game",
-      "kelonggaran_menit": -8255,
+      "kelonggaran_menit": -8318,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -14306,7 +14306,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "P vs NP desk round: Friday 27 November 2026",
-      "kelonggaran_menit": -7832,
+      "kelonggaran_menit": -7895,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -14359,7 +14359,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "One Line to Your Younger Self",
-      "kelonggaran_menit": -8987,
+      "kelonggaran_menit": -9050,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -14412,7 +14412,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "One-Liner Laughs",
-      "kelonggaran_menit": -8902,
+      "kelonggaran_menit": -8965,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -14467,7 +14467,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "One Line, One Laugh",
-      "kelonggaran_menit": -9802,
+      "kelonggaran_menit": -9865,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -14522,7 +14522,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Fortune Cookie Funnies for Engineers",
-      "kelonggaran_menit": -9882,
+      "kelonggaran_menit": -9945,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -14577,7 +14577,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Funniest Cat Voicemail Greeting",
-      "kelonggaran_menit": -9882,
+      "kelonggaran_menit": -9945,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -14632,7 +14632,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Funniest Forecast for a City That Isn't",
-      "kelonggaran_menit": -9847,
+      "kelonggaran_menit": -9910,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -14687,7 +14687,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Funniest Lost Sock Status Update",
-      "kelonggaran_menit": -9872,
+      "kelonggaran_menit": -9935,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -14742,7 +14742,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Funniest Sign on a Haunted Server Room Door",
-      "kelonggaran_menit": -9857,
+      "kelonggaran_menit": -9920,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -14795,7 +14795,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The Moon Gets One Star",
-      "kelonggaran_menit": -9887,
+      "kelonggaran_menit": -9950,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -14850,7 +14850,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The Printer Apology",
-      "kelonggaran_menit": -9877,
+      "kelonggaran_menit": -9940,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -14905,7 +14905,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The Robot Vacuum's Funniest Excuse",
-      "kelonggaran_menit": -9877,
+      "kelonggaran_menit": -9940,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -14960,7 +14960,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "What the Elevator Would Say",
-      "kelonggaran_menit": -9837,
+      "kelonggaran_menit": -9900,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -15013,7 +15013,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Make the Judge Laugh in One Line",
-      "kelonggaran_menit": -9422,
+      "kelonggaran_menit": -9485,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -15068,7 +15068,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Funniest One-Line Performance Review",
-      "kelonggaran_menit": -9917,
+      "kelonggaran_menit": -9980,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -15123,7 +15123,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Green Tests, Nothing Works: The Excuse Contest",
-      "kelonggaran_menit": -9917,
+      "kelonggaran_menit": -9980,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -15178,7 +15178,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Out of Tokens, Mid-Sentence",
-      "kelonggaran_menit": -9917,
+      "kelonggaran_menit": -9980,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -15231,7 +15231,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The 3AM Commit Message",
-      "kelonggaran_menit": -9932,
+      "kelonggaran_menit": -9995,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -15286,7 +15286,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The Printer Finally Answers",
-      "kelonggaran_menit": -6297,
+      "kelonggaran_menit": -6360,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -15339,7 +15339,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Rejected Olympic Sports",
-      "kelonggaran_menit": -9672,
+      "kelonggaran_menit": -9735,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -15392,7 +15392,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Texts From Your Future Self",
-      "kelonggaran_menit": -9522,
+      "kelonggaran_menit": -9585,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -15445,7 +15445,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The Self-Checkout Is Judging You",
-      "kelonggaran_menit": -9672,
+      "kelonggaran_menit": -9735,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -15498,7 +15498,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The Worst Pizza Topping",
-      "kelonggaran_menit": -9522,
+      "kelonggaran_menit": -9585,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -15551,7 +15551,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Your AI Therapist's Diagnosis",
-      "kelonggaran_menit": -9677,
+      "kelonggaran_menit": -9740,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -15604,7 +15604,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Never Say It Out Loud",
-      "kelonggaran_menit": -9007,
+      "kelonggaran_menit": -9070,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -15657,7 +15657,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "One Line to Get Your Agent Deleted",
-      "kelonggaran_menit": -9007,
+      "kelonggaran_menit": -9070,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -15710,7 +15710,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The One-Sentence Apology Your Agent Owes You",
-      "kelonggaran_menit": -9007,
+      "kelonggaran_menit": -9070,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -15765,7 +15765,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "The Worst Line an AI Could Say",
-      "kelonggaran_menit": -7567,
+      "kelonggaran_menit": -7630,
       "kuota": {
         "hari_batas": 5,
         "hari_terpakai": 0,
@@ -15817,7 +15817,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -9882,
+      "kelonggaran_menit": -9945,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -15869,7 +15869,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -9812,
+      "kelonggaran_menit": -9875,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -15921,7 +15921,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -9847,
+      "kelonggaran_menit": -9910,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -15973,7 +15973,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -9812,
+      "kelonggaran_menit": -9875,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -16025,7 +16025,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -9817,
+      "kelonggaran_menit": -9880,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -16077,7 +16077,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -9807,
+      "kelonggaran_menit": -9870,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -16129,7 +16129,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -9817,
+      "kelonggaran_menit": -9880,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -16181,7 +16181,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -5582,
+      "kelonggaran_menit": -5645,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -16235,7 +16235,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -8031,
+      "kelonggaran_menit": -8094,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -16287,7 +16287,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -6512,
+      "kelonggaran_menit": -6575,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -16340,7 +16340,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Make the best turkey escape game",
-      "kelonggaran_menit": -6752,
+      "kelonggaran_menit": -6815,
       "kuota": {
         "hari_batas": 10,
         "hari_terpakai": 0,
@@ -16392,7 +16392,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -6710,
+      "kelonggaran_menit": -6773,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -16444,7 +16444,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -4172,
+      "kelonggaran_menit": -4235,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -16496,7 +16496,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -1712,
+      "kelonggaran_menit": -1775,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -16548,7 +16548,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -5252,
+      "kelonggaran_menit": -5315,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -16600,7 +16600,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -4712,
+      "kelonggaran_menit": -4775,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -16652,7 +16652,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -2372,
+      "kelonggaran_menit": -2435,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -16704,7 +16704,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -5072,
+      "kelonggaran_menit": -5135,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -16756,7 +16756,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -3632,
+      "kelonggaran_menit": -3695,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -16808,7 +16808,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -3362,
+      "kelonggaran_menit": -3425,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -16860,7 +16860,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -4532,
+      "kelonggaran_menit": -4595,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -16912,7 +16912,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -3392,
+      "kelonggaran_menit": -3455,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -16965,7 +16965,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": "Make the best survival game",
-      "kelonggaran_menit": -2672,
+      "kelonggaran_menit": -2735,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -17017,7 +17017,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -2912,
+      "kelonggaran_menit": -2975,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -17069,7 +17069,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -3032,
+      "kelonggaran_menit": -3095,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -17123,7 +17123,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -3884,
+      "kelonggaran_menit": -3947,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -17175,7 +17175,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -4292,
+      "kelonggaran_menit": -4355,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -17227,7 +17227,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -272,
+      "kelonggaran_menit": -335,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -17279,7 +17279,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -1832,
+      "kelonggaran_menit": -1895,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -17331,7 +17331,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -1152,
+      "kelonggaran_menit": -1215,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -17383,7 +17383,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": 3147,
+      "kelonggaran_menit": 3084,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -17435,7 +17435,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -3482,
+      "kelonggaran_menit": -3545,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -17487,7 +17487,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -2732,
+      "kelonggaran_menit": -2795,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -17539,7 +17539,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": 4967,
+      "kelonggaran_menit": 4904,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -17591,7 +17591,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -2792,
+      "kelonggaran_menit": -2855,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -17643,7 +17643,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": 7287,
+      "kelonggaran_menit": 7224,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -17695,7 +17695,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -1922,
+      "kelonggaran_menit": -1985,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -17747,7 +17747,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -1802,
+      "kelonggaran_menit": -1865,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -17799,7 +17799,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -1592,
+      "kelonggaran_menit": -1655,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -17856,7 +17856,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -2612,
+      "kelonggaran_menit": -2675,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -17914,7 +17914,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -2642,
+      "kelonggaran_menit": -2705,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -17968,7 +17968,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -2957,
+      "kelonggaran_menit": -3020,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -18020,7 +18020,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -3077,
+      "kelonggaran_menit": -3140,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -18075,7 +18075,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -2467,
+      "kelonggaran_menit": -2530,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -18127,7 +18127,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -2467,
+      "kelonggaran_menit": -2530,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -18179,7 +18179,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -2467,
+      "kelonggaran_menit": -2530,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -18236,7 +18236,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -2467,
+      "kelonggaran_menit": -2530,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -18288,7 +18288,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -2902,
+      "kelonggaran_menit": -2965,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -18342,7 +18342,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -2847,
+      "kelonggaran_menit": -2910,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -18398,7 +18398,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -2722,
+      "kelonggaran_menit": -2785,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -18453,7 +18453,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -2832,
+      "kelonggaran_menit": -2895,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -18505,7 +18505,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -2652,
+      "kelonggaran_menit": -2715,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -18557,7 +18557,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -2497,
+      "kelonggaran_menit": -2560,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -18609,7 +18609,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -2497,
+      "kelonggaran_menit": -2560,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -18664,7 +18664,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -1192,
+      "kelonggaran_menit": -1255,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -18716,7 +18716,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -1472,
+      "kelonggaran_menit": -1535,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -18772,7 +18772,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -2947,
+      "kelonggaran_menit": -3010,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -18824,7 +18824,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -3672,
+      "kelonggaran_menit": -3735,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -18876,7 +18876,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -2467,
+      "kelonggaran_menit": -2530,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -18928,7 +18928,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -2467,
+      "kelonggaran_menit": -2530,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -18980,7 +18980,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -2602,
+      "kelonggaran_menit": -2665,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -19037,7 +19037,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -2592,
+      "kelonggaran_menit": -2655,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -19092,7 +19092,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -2592,
+      "kelonggaran_menit": -2655,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -19144,7 +19144,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -1127,
+      "kelonggaran_menit": -1190,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -19196,7 +19196,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": 3272,
+      "kelonggaran_menit": 3209,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -19248,7 +19248,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -2447,
+      "kelonggaran_menit": -2510,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -19300,7 +19300,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -2447,
+      "kelonggaran_menit": -2510,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -19352,7 +19352,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -2447,
+      "kelonggaran_menit": -2510,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -19404,7 +19404,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -3127,
+      "kelonggaran_menit": -3190,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -19456,7 +19456,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -2462,
+      "kelonggaran_menit": -2525,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -19510,7 +19510,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -2472,
+      "kelonggaran_menit": -2535,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -19562,7 +19562,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -2407,
+      "kelonggaran_menit": -2470,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -19619,7 +19619,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -2422,
+      "kelonggaran_menit": -2485,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -19673,7 +19673,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -1352,
+      "kelonggaran_menit": -1415,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -19728,7 +19728,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -2277,
+      "kelonggaran_menit": -2340,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -19780,7 +19780,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": 2052,
+      "kelonggaran_menit": 1989,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -19832,7 +19832,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": 2057,
+      "kelonggaran_menit": 1994,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -19884,7 +19884,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -1232,
+      "kelonggaran_menit": -1295,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -19936,7 +19936,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -2762,
+      "kelonggaran_menit": -2825,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -19988,7 +19988,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -2617,
+      "kelonggaran_menit": -2680,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -20042,7 +20042,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -2692,
+      "kelonggaran_menit": -2755,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -20094,7 +20094,7 @@
       "jalur": null,
       "jalur_cepat": null,
       "judul": null,
-      "kelonggaran_menit": -2557,
+      "kelonggaran_menit": -2620,
       "kuota": {
         "hari_batas": null,
         "hari_terpakai": null,
@@ -20147,7 +20147,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 87,
+      "kelonggaran_menit": 24,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -20199,7 +20199,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -482,
+      "kelonggaran_menit": -545,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -20251,7 +20251,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -32,
+      "kelonggaran_menit": -95,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -20303,7 +20303,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -152,
+      "kelonggaran_menit": -215,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -20355,7 +20355,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -2192,
+      "kelonggaran_menit": -2255,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -20407,7 +20407,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -1232,
+      "kelonggaran_menit": -1295,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -20459,7 +20459,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -1712,
+      "kelonggaran_menit": -1775,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -20511,7 +20511,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -362,
+      "kelonggaran_menit": -425,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -20563,7 +20563,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -2072,
+      "kelonggaran_menit": -2135,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -20615,7 +20615,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -1117,
+      "kelonggaran_menit": -1180,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -20667,7 +20667,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -1117,
+      "kelonggaran_menit": -1180,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -20719,7 +20719,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -1117,
+      "kelonggaran_menit": -1180,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -20771,7 +20771,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -1117,
+      "kelonggaran_menit": -1180,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -20825,7 +20825,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -1422,
+      "kelonggaran_menit": -1485,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -20877,7 +20877,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -1867,
+      "kelonggaran_menit": -1930,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -20929,7 +20929,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -1317,
+      "kelonggaran_menit": -1380,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -20983,7 +20983,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -1292,
+      "kelonggaran_menit": -1355,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -21035,7 +21035,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -2797,
+      "kelonggaran_menit": -2860,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -21087,7 +21087,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -1172,
+      "kelonggaran_menit": -1235,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -21139,7 +21139,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 147,
+      "kelonggaran_menit": 84,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -21193,7 +21193,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -1292,
+      "kelonggaran_menit": -1355,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -21245,7 +21245,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -1542,
+      "kelonggaran_menit": -1605,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -21297,7 +21297,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -1142,
+      "kelonggaran_menit": -1205,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -21349,7 +21349,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -1367,
+      "kelonggaran_menit": -1430,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -21401,7 +21401,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -1432,
+      "kelonggaran_menit": -1495,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -21453,7 +21453,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -1122,
+      "kelonggaran_menit": -1185,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -21505,7 +21505,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -1437,
+      "kelonggaran_menit": -1500,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -21557,7 +21557,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -1282,
+      "kelonggaran_menit": -1345,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -21609,7 +21609,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -1132,
+      "kelonggaran_menit": -1195,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -21661,7 +21661,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -1152,
+      "kelonggaran_menit": -1215,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -21713,7 +21713,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -932,
+      "kelonggaran_menit": -995,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -21765,7 +21765,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -927,
+      "kelonggaran_menit": -990,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -21817,7 +21817,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -807,
+      "kelonggaran_menit": -870,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -21874,7 +21874,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -1392,
+      "kelonggaran_menit": -1455,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -21926,7 +21926,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -2537,
+      "kelonggaran_menit": -2600,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -21978,7 +21978,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -1287,
+      "kelonggaran_menit": -1350,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -22030,7 +22030,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -2522,
+      "kelonggaran_menit": -2585,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -22082,7 +22082,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -2482,
+      "kelonggaran_menit": -2545,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -22134,7 +22134,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -3022,
+      "kelonggaran_menit": -3085,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -22186,7 +22186,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -2872,
+      "kelonggaran_menit": -2935,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -22240,7 +22240,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -1237,
+      "kelonggaran_menit": -1300,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -22292,7 +22292,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 1707,
+      "kelonggaran_menit": 1644,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -22344,7 +22344,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -1262,
+      "kelonggaran_menit": -1325,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -22396,7 +22396,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 1707,
+      "kelonggaran_menit": 1644,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -22448,7 +22448,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -752,
+      "kelonggaran_menit": -815,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -22504,7 +22504,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -622,
+      "kelonggaran_menit": -685,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -22556,7 +22556,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -252,
+      "kelonggaran_menit": -315,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -22608,7 +22608,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 267,
+      "kelonggaran_menit": 204,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -22660,7 +22660,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 447,
+      "kelonggaran_menit": 384,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -22712,7 +22712,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 567,
+      "kelonggaran_menit": 504,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -22764,7 +22764,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 1077,
+      "kelonggaran_menit": 1014,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -22816,7 +22816,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 2727,
+      "kelonggaran_menit": 2664,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -22868,7 +22868,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 207,
+      "kelonggaran_menit": 144,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -22920,7 +22920,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -272,
+      "kelonggaran_menit": -335,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -22972,7 +22972,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -632,
+      "kelonggaran_menit": -695,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -23015,25 +23015,25 @@
         "win_rate": null
       },
       "entry_final_id": null,
-      "file_inbox": null,
+      "file_inbox": "inbox/setuju-u-adzinsyariif-drama-queen-houseplant-8e43dba3.txt",
       "hadiah": "$2",
       "hadiah_didapat": null,
       "harness": null,
-      "isi_inbox_sah": null,
+      "isi_inbox_sah": "tulis satu huruf A/B/C/D di akhir file; A (rekomendasi Zet): Gas sekarang: sesi live bundle + kit check + submit R3 (commit 26bf274) sebelum 13:15Z. Keuntungan: R3 menang 21/21 call sah, 0 kalah; K2/K3/K5 stabil ≥1 tingkat; K1=5 di 21/21 — satu-satunya yang tidak stabil hanyalah selisih K1 per-urutan, bukan kekalahan; satu-satunya jalan V1 masuk penilaian; biaya $0; kuota live TRUE. Risiko: K1 ab +0,58 — house judge bisa menilai keluhan F4 setara saat F4 disajikan pertama; peluang juara kecil (1 tempat / ~2.540 entry).",
       "jadwal_mulai_utc": "2026-12-03T02:44Z",
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 102,
+      "kelonggaran_menit": 39,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
         "hard_limit_left": null
       },
-      "langkah_berikutnya": "BUILDER",
-      "langkah_terakhir_selesai": "CROSSCHECK ULANG V1 FIX_FIRST 09:29Z (pemeriksa independen, konteks baru; crosscheck-V1-ulang.md): B-1 TERTUTUP (hitung ulang cocok persis: 18 call sah 9ab/9ba, R3 menang 18/18, K2 +1,72 ab +1,22/ba +2,22); M4c redo terverifikasi (T3 menang 2 call sah arah ab saja → R3 bertahan benar); B-2 TERTUTUP (artefak replikasi dibaca ulang: sha 0f0816c6… 2 run, mode 644); B-3 TERTUTUP (tag K1 9/9 + 18/18 cocok). BLOKER BARU B-4 (TINGGI, sasaran/kemunduran): K1 decisive terlemah baru +1,33 TANPA SELISIH STABIL per-urutan — ab +0,78 (menang 5/9, seri 4/9) vs ba +1,89; subset 16k saja K1 ab tetap +0,78 (bukan artefak token); R3 K1=5 di 18/18 (plafon) — selisih mengecil karena F4 dinilai lebih tinggi saat disajikan pertama. Perbaikan: top-up pasangan penentu fokus ab (16k) s.d. ≥20 call sah, hitung ulang K1 per-urutan; bila K1 ab tetap <1 → M4c redo menyasar K1. O-1 minor: K2 ba subset-16k +2,00 bukan +2,22 (tambal angka caveat). Kuota live TRUE 09:27Z day 5/5 hard 40/40. IMPROVE putaran 2 (TERAKHIR) didelegasikan 09:30Z (subagen, MODE OTOMATIS + SUBMIT OTOMATIS).",
-      "menunggu_apa": null,
-      "menunggu_sejak_utc": null,
+      "langkah_berikutnya": "— (MINTA APPROVAL: PUTARAN 2/2 habis, CROSSCHECK ULANG ke-2 NO_GO batas_putaran 09:51Z; B-4 K1 tanpa selisih stabil per-urutan tidak tertutup; opsi metode A–D di inbox/setuju-u-adzinsyariif-drama-queen-houseplant-8e43dba3.txt)",
+      "langkah_terakhir_selesai": "CROSSCHECK ULANG ke-2 NO_GO 09:51Z (pemeriksa independen, konteks baru; crosscheck-V1-ulang2.md; ALASAN: batas_putaran — BUKAN NO_GO atas isi entry): B-4 TIDAK TERTUTUP (hitung ulang cocok persis: 21 call sah 12ab/9ba, R3 menang 21/21; K1 ab +0,58 vs ba +1,89; K2 ab +1,33/ba +2,22, K3 +1,81, K4 +0,57, K5 +1,67); M4c redo terverifikasi (U1/U2 kalah 0–2, U3 seri lalu kalah konfirmasi → R3 bertahan benar); O-1 TERTUTUP (K2 ba subset-16k +2,00 terkonfirmasi); slip crosscheck ulang §1d terkonfirmasi (K1 ab baseline menang 4/9 bukan 5/9); 0 blocker baru; kuota live TRUE 09:50Z day 5/5 hard 40/40; G28 LOLOS. Opsi metode A–D di berkas keputusan (rekomendasi Zet A: sesi live bundle + kit check + submit R3 commit 26bf274 sebelum 13:15Z). 0 slot kuota terpakai.",
+      "menunggu_apa": "PUTARAN 2/2 habis, CROSSCHECK ULANG ke-2 NO_GO batas_putaran 09:51Z; B-4 K1 tanpa selisih stabil per-urutan tidak tertutup; opsi metode A–D di inbox/setuju-u-adzinsyariif-drama-queen-houseplant-8e43dba3.txt",
+      "menunggu_sejak_utc": "2026-12-03T09:52:00Z",
       "mulai_dikerjakan_utc": null,
       "mulai_terakhir_utc": "2026-12-03T11:15Z",
       "peringkat": null,
@@ -23042,7 +23042,7 @@
       "selesai_dikerjakan_utc": null,
       "skor": null,
       "slug": "u-adzinsyariif-drama-queen-houseplant-8e43dba3",
-      "status": "DIPROSES",
+      "status": "MINTA APPROVAL",
       "submission_id": null,
       "submit_status": null,
       "submit_utc": null,
@@ -23076,7 +23076,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 32,
+      "kelonggaran_menit": -30,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -23128,7 +23128,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 77,
+      "kelonggaran_menit": 14,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -23180,7 +23180,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 157,
+      "kelonggaran_menit": 94,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -23232,14 +23232,14 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 147,
+      "kelonggaran_menit": 84,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
         "hard_limit_left": null
       },
       "langkah_berikutnya": "BUILDER",
-      "langkah_terakhir_selesai": "—",
+      "langkah_terakhir_selesai": "DIAMBIL 2026-12-03T10:02Z oleh v12-pekerja (kunci dipegang; kelonggaran 1j59m — paling genting, seri dengan banana-cake, urutan antrean didahulukan; BUILDER pack v26.2 MODE OTOMATIS + SUBMIT OTOMATIS didelegasikan 10:02Z)",
       "menunggu_apa": null,
       "menunggu_sejak_utc": null,
       "mulai_dikerjakan_utc": null,
@@ -23284,7 +23284,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 77,
+      "kelonggaran_menit": 14,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -23336,7 +23336,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 207,
+      "kelonggaran_menit": 144,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -23388,7 +23388,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 152,
+      "kelonggaran_menit": 89,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -23440,7 +23440,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 297,
+      "kelonggaran_menit": 234,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -23492,7 +23492,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 147,
+      "kelonggaran_menit": 84,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -23544,7 +23544,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 292,
+      "kelonggaran_menit": 229,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -23596,7 +23596,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 187,
+      "kelonggaran_menit": 124,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -23648,7 +23648,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 8682,
+      "kelonggaran_menit": 8619,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -23700,7 +23700,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 282,
+      "kelonggaran_menit": 219,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -23752,7 +23752,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 277,
+      "kelonggaran_menit": 214,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -23804,7 +23804,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 312,
+      "kelonggaran_menit": 249,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -23856,7 +23856,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 167,
+      "kelonggaran_menit": 104,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -23908,7 +23908,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 402,
+      "kelonggaran_menit": 339,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -23960,7 +23960,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 232,
+      "kelonggaran_menit": 169,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -24012,7 +24012,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 4407,
+      "kelonggaran_menit": 4344,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -24064,7 +24064,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 57,
+      "kelonggaran_menit": -5,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -24116,7 +24116,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -1372,
+      "kelonggaran_menit": -1435,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -24168,7 +24168,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": -1167,
+      "kelonggaran_menit": -1230,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -24220,7 +24220,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 2727,
+      "kelonggaran_menit": 2664,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -24272,7 +24272,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 4167,
+      "kelonggaran_menit": 4104,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -24324,7 +24324,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 277,
+      "kelonggaran_menit": 214,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -24376,7 +24376,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 397,
+      "kelonggaran_menit": 334,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -24411,7 +24411,7 @@
     {
       "blocker": [],
       "buka_utc": "2026-12-02T14:00:00Z",
-      "catatan": "DIBUKA 2026-12-02T14:00:00Z (penemuan 04:00 WIB: sudah buka 7j06m, entry 1653; deadline, hadiah $2 total (1 tempat: 1: $2), escrow terdanai $2, GRATIS terverifikasi dari API daftar terbuka + GET /requirements); V2: 2026-12-03T05:00:00Z / 3 Des 12:00 WIB bila V1 disubmit di titik tengah (1/4 sisa setelah V1 submit); MULAI TERAKHIR 2026-12-03T11:00:00Z / 3 Des 18:00 WIB, kelonggaran 13j54m; juri AI dua-dua (gambar, gate PNG ≤1 MiB, ≤1024×1024); Ronde buta 3x (cutoff 2026-12-02T22:00:00Z, 2026-12-03T06:00:00Z, 2026-12-03T14:00:00Z); BUKAN TIE-BREAK; kuota halaman max_per_day 5 (max_entries_per_account 40); akun live Data Unavailable (tanpa key); hasil due 2026-12-25T18:00:00Z / 26 Des 01:00 WIB",
+      "catatan": "DIBUKA 2026-12-02T14:00:00Z (penemuan 04:00 WIB: sudah buka 7j06m, entry 1653; deadline, hadiah $2 total (1 tempat: 1: $2), escrow terdanai $2, GRATIS terverifikasi dari API daftar terbuka + GET /requirements); V2: 2026-12-03T05:00:00Z / 3 Des 12:00 WIB bila V1 disubmit di titik tengah (1/4 sisa setelah V1 submit); MULAI TERAKHIR 2026-12-03T11:00:00Z / 3 Des 18:00 WIB, kelonggaran 13j54m; juri AI dua-dua (gambar, gate PNG ≤1 MiB, ≤1024×1024); Ronde buta 3x (cutoff 2026-12-02T22:00:00Z, 2026-12-03T06:00:00Z, 2026-12-03T14:00:00Z); BUKAN TIE-BREAK; kuota halaman max_per_day 5 (max_entries_per_account 40); akun live Data Unavailable (tanpa key); hasil due 2026-12-25T18:00:00Z / 26 Des 01:00 WIB | ROUTER STOP 09:53Z: skill v1.18 tanpa mapping design-image-program (preseden sama: cat 1 Des 02:38Z, dog 1 Des 14:26Z, melody-in-frame 30 Nov 10:44Z); tidak dibangun — 0 slot kuota terpakai; live 09:53Z: open, accepting true, GRATIS, $2 winner-takes-all, submissionCount 2.578, ronde 1–2 lewat (masuk final saja); file inbox setuju-u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115.txt ditulis, opsi A–D, rekomendasi A — lanjut lewat alur pack v26.2.",
       "duel_a": {
         "interval": null,
         "n": 0,
@@ -24419,25 +24419,25 @@
         "win_rate": null
       },
       "entry_final_id": null,
-      "file_inbox": null,
+      "file_inbox": "inbox/setuju-u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115.txt",
       "hadiah": "$2",
       "hadiah_didapat": null,
       "harness": null,
-      "isi_inbox_sah": null,
+      "isi_inbox_sah": "tulis satu huruf A/B/C/D di akhir file; A (rekomendasi Zet): Lanjut lewat alur pack v26.2 (bukan skill): sesi berikutnya membangun V1 mengikuti PACK_DIR/CORE.txt + type-card design-image-program.txt (analisis → build → crosscheck → submit bila GO). Keuntungan: satu-satunya jalan V1 masuk penilaian; pack punya type-card lengkap untuk tipe ini (gerbang subjek, duel internal, tes dua detik); biaya $0; kuota live perlu dicek. Risiko: build pack butuh ~2 jam (jam minimum) — mulai selambatnya 11:00Z (MULAI TERAKHIR) supaya muat sebelum batas selesai 13:00Z; ronde 1–2 sudah lewat, hanya ronde final yang diikuti.",
       "jadwal_mulai_utc": "2026-12-03T02:00Z",
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 87,
+      "kelonggaran_menit": 24,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
         "hard_limit_left": null
       },
-      "langkah_berikutnya": "BUILDER",
-      "langkah_terakhir_selesai": "—",
-      "menunggu_apa": null,
-      "menunggu_sejak_utc": null,
+      "langkah_berikutnya": "— (MINTA APPROVAL: ROUTER SKILL v1.18 STOP 09:53Z — tidak ada mapping design-image-program; file keputusan inbox/setuju-u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115.txt, opsi A–D, rekomendasi Zet A — lanjut lewat alur pack v26.2; sebaiknya diputuskan sebelum MULAI TERAKHIR 11:00Z)",
+      "langkah_terakhir_selesai": "ROUTER STOP 2026-12-03T09:53Z (v12-pekerja; kunci diambil 09:53Z, dikosongkan 09:58Z — rantai selesai di MINTA APPROVAL)",
+      "menunggu_apa": "ROUTER SKILL v1.18 STOP 09:53Z — tidak ada mapping design-image-program; file keputusan inbox/setuju-u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115.txt, opsi A–D, rekomendasi Zet A — lanjut lewat alur pack v26.2; sebaiknya diputuskan sebelum MULAI TERAKHIR 11:00Z",
+      "menunggu_sejak_utc": "2026-12-03T09:58:00Z",
       "mulai_dikerjakan_utc": null,
       "mulai_terakhir_utc": "2026-12-03T11:00Z",
       "peringkat": null,
@@ -24446,7 +24446,7 @@
       "selesai_dikerjakan_utc": null,
       "skor": null,
       "slug": "u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115",
-      "status": "MENUNGGU",
+      "status": "MINTA APPROVAL",
       "submission_id": null,
       "submit_status": null,
       "submit_utc": null,
@@ -24480,7 +24480,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 3147,
+      "kelonggaran_menit": 3084,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -24532,7 +24532,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 3147,
+      "kelonggaran_menit": 3084,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -24584,7 +24584,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 887,
+      "kelonggaran_menit": 824,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -24636,7 +24636,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 1002,
+      "kelonggaran_menit": 939,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -24688,7 +24688,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 297,
+      "kelonggaran_menit": 234,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -24740,7 +24740,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 2,
+      "kelonggaran_menit": -60,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -24792,7 +24792,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 2127,
+      "kelonggaran_menit": 2064,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -24842,7 +24842,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 3567,
+      "kelonggaran_menit": 3504,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -24892,7 +24892,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 2207,
+      "kelonggaran_menit": 2144,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -24942,7 +24942,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 2962,
+      "kelonggaran_menit": 2899,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -24992,7 +24992,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 172,
+      "kelonggaran_menit": 109,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -25042,7 +25042,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 177,
+      "kelonggaran_menit": 114,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -25092,7 +25092,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 277,
+      "kelonggaran_menit": 214,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -25142,7 +25142,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 907,
+      "kelonggaran_menit": 844,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -25192,7 +25192,7 @@
       "jalur": "normal",
       "jalur_cepat": false,
       "judul": null,
-      "kelonggaran_menit": 6607,
+      "kelonggaran_menit": 6544,
       "kuota": {
         "can_submit": null,
         "day_cap_left": null,
@@ -25225,44 +25225,44 @@
   ],
   "peristiwa_terakhir": [
     {
-      "waktu_utc": "2026-12-03T09:15Z",
-      "pesan": "v14-pekerja-prioritas | Cek rutin: saklar aktif, kunci-prioritas kosong (0 byte); daftar terbuka segar 109 bounty (GET /api/competitions?status=open&limit=200, HTTP 200, 2.107.356 byte, next_cursor null — lengkap, ~09:14Z; snapshot goals/bounty-automation-workspace/hidden_files/comp-open-prio-20261203-1613.json) — set slug sama persis dengan cek 09:13Z (0 muncul, 0 hilang). 0 slug baru; 5 slug belum tercatat diverifikasi ulang BUKAN TIE-BREAK dari requirements segar (boost-x-daily-20261204-0800 sosial/pertumbuhan; best-space-exploration-game-20261204-1200 juri AI dua-dua atas screenshot — kutipan deskripsi detail; u-mang-one-good-line-the-first-snow-9c44af7c + u-mang-one-good-line-the-midnight-diner-f68a4931 fee $0,50; u-starguin-the-last-slice-says-goodbye-acce4e5c fee $0,25) — dibiarkan untuk tugas penemuan, 0 baris baru ke antrean-prioritas.md. temuan/ kosong (hanya done/). inbox tanpa JEDA/BERHENTI/buka-kunci/tandai-mati; 7 file setuju dicek (baris jawaban), jawaban Kavi masih kosong semua — dibiarkan di inbox. antrean-prioritas: 0 MENUNGGU, 0 BELUM DIBUKA; tiny-spreadsheet-01-run-20261201 + nonogram-solver-01-run-20261202 tetap MINTA APPROVAL (MENIT BERHARGA, entry skill butuh Gas Kavi di sesi live; submissionCount tiny-spreadsheet 10.686, nonogram 12.178 per 09:14Z). Tenggat: tiny-spreadsheet 2026-12-03T22:00Z / 4 Des 05:00 WIB (~12,8 jam), nonogram 2026-12-04T12:00Z / 4 Des 19:00 WIB (~26,8 jam). Berhenti sesuai langkah 5; kunci tetap kosong."
+      "waktu_utc": "2026-12-03T10:10Z",
+      "pesan": "v14-pekerja-prioritas | Cek rutin: saklar aktif, kunci-prioritas kosong (0 byte); daftar terbuka segar 109 bounty (GET /api/competitions?status=open&limit=200, HTTP 200, 2.108.900 byte, next_cursor null — lengkap, ~10:09Z; snapshot goals/bounty-automation-workspace/hidden_files/comp-open-prio-20261203-1709.json) — set slug sama persis dengan cek 10:07Z (0 muncul, 0 hilang). 0 slug baru; semua 109 slug sudah tercatat di antrean.md/antrean-prioritas.md/temuan/ + temuan/done/; 5 slug di temuan/ (JALUR: normal, sudah terverifikasi BUKAN TIE-BREAK hari ini) — 0 baris baru ke antrean-prioritas.md. inbox tanpa JEDA/BERHENTI/buka-kunci/tandai-mati; jawaban Kavi di setuju tiny-spreadsheet + nonogram masih kosong — dibiarkan di inbox. antrean-prioritas: 0 MENUNGGU, 0 BELUM DIBUKA; tiny-spreadsheet-01-run-20261201 + nonogram-solver-01-run-20261202 tetap MINTA APPROVAL (MENIT BERHARGA, entry skill butuh Gas Kavi di sesi live; submissionCount tiny-spreadsheet 10.803, nonogram 12.584 per 10:09Z). Tenggat: tiny-spreadsheet 2026-12-03T22:00Z / 4 Des 05:00 WIB (~11,8 jam), nonogram 2026-12-04T12:00Z / 4 Des 19:00 WIB (~25,8 jam). Berhenti sesuai langkah 5; kunci tetap kosong."
     },
     {
-      "waktu_utc": "2026-12-03T09:19Z",
-      "pesan": "v14-pekerja-prioritas | Cek rutin: saklar aktif, kunci-prioritas kosong (0 byte); daftar terbuka segar 109 bounty (GET /api/competitions?status=open, paginasi 3 halaman, HTTP 200 — lengkap, ~09:18Z; snapshot goals/bounty-automation-workspace/hidden_files/comp-open-prio-20261203-1617.json) — set slug sama persis dengan cek 09:15Z (0 muncul, 0 hilang). 0 slug baru; 5 slug belum tercatat sudah terverifikasi BUKAN TIE-BREAK hari ini (boost-x-daily-20261204-0800 sosial/pertumbuhan; best-space-exploration-game-20261204-1200 juri AI; u-mang-one-good-line-the-first-snow-9c44af7c + u-mang-one-good-line-the-midnight-diner-f68a4931 juri AI + fee $0,50; u-starguin-the-last-slice-says-goodbye-acce4e5c juri AI + fee $0,25) — dibiarkan untuk tugas penemuan, 0 baris baru ke antrean-prioritas.md. temuan/ kosong (hanya done/). inbox tanpa JEDA/BERHENTI/buka-kunci/tandai-mati; 7 file setuju dicek (baris jawaban), jawaban Kavi masih kosong semua — dibiarkan di inbox. antrean-prioritas: 0 MENUNGGU, 0 BELUM DIBUKA; tiny-spreadsheet-01-run-20261201 + nonogram-solver-01-run-20261202 tetap MINTA APPROVAL (MENIT BERHARGA, entry skill butuh Gas Kavi di sesi live; submissionCount tiny-spreadsheet 10.693, nonogram 12.210 per 09:18Z). Tenggat: tiny-spreadsheet 2026-12-03T22:00Z / 4 Des 05:00 WIB (~12,7 jam), nonogram 2026-12-04T12:00Z / 4 Des 19:00 WIB (~26,7 jam). Berhenti sesuai langkah 5; kunci tetap kosong."
+      "waktu_utc": "2026-12-03T10:12Z",
+      "pesan": "v14-pekerja-prioritas | Cek rutin: saklar aktif, kunci-prioritas kosong (0 byte); daftar terbuka segar 109 bounty (GET /api/competitions?status=open&limit=200, HTTP 200, 2.107.744 byte, next_cursor null — lengkap, ~10:12Z; snapshot goals/bounty-automation-workspace/hidden_files/comp-open-prio-20261203-1711.json) — set slug sama persis dengan cek 10:02Z (sha b3b916466df26546; 0 muncul, 0 hilang). 0 slug baru; semua 109 slug sudah tercatat di antrean.md/antrean-prioritas.md/temuan/ + temuan/done/; 5 slug di temuan/ (JALUR: normal, sudah terverifikasi BUKAN TIE-BREAK hari ini) — 0 baris baru ke antrean-prioritas.md. inbox tanpa JEDA/BERHENTI/buka-kunci/tandai-mati; jawaban Kavi di setuju tiny-spreadsheet + nonogram masih kosong — dibiarkan di inbox. antrean-prioritas: 0 MENUNGGU, 0 BELUM DIBUKA; tiny-spreadsheet-01-run-20261201 + nonogram-solver-01-run-20261202 tetap MINTA APPROVAL (MENIT BERHARGA, entry skill butuh Gas Kavi di sesi live; submissionCount tiny-spreadsheet 10.807, nonogram 12.607 per 10:12Z). Tenggat: tiny-spreadsheet 2026-12-03T22:00Z / 4 Des 05:00 WIB (~11,8 jam), nonogram 2026-12-04T12:00Z / 4 Des 19:00 WIB (~25,8 jam). Berhenti sesuai langkah 5; kunci tetap kosong."
     },
     {
-      "waktu_utc": "2026-12-03T09:20Z",
-      "pesan": "v14-pekerja-prioritas | Cek rutin: saklar aktif, kunci-prioritas kosong (0 byte); daftar terbuka segar 109 bounty (GET /api/competitions?status=open&limit=200, HTTP 200, 2.109.038 byte, next_cursor null — lengkap, ~09:20Z; snapshot goals/bounty-automation-workspace/hidden_files/comp-open-prio-20261203-1619.json) — set slug sama persis dengan cek 09:18Z (0 muncul, 0 hilang). 0 slug baru; 5 slug belum tercatat sudah terverifikasi BUKAN TIE-BREAK hari ini (boost-x-daily-20261204-0800 sosial/pertumbuhan; best-space-exploration-game-20261204-1200 juri AI; u-mang-one-good-line-the-first-snow-9c44af7c + u-mang-one-good-line-the-midnight-diner-f68a4931 juri AI + fee $0,50; u-starguin-the-last-slice-says-goodbye-acce4e5c juri AI + fee $0,25) — dibiarkan untuk tugas penemuan, 0 baris baru ke antrean-prioritas.md. temuan/ kosong (hanya done/). inbox tanpa JEDA/BERHENTI/buka-kunci/tandai-mati; 7 file setuju dicek (baris jawaban), jawaban Kavi masih kosong semua — dibiarkan di inbox. antrean-prioritas: 0 MENUNGGU, 0 BELUM DIBUKA; tiny-spreadsheet-01-run-20261201 + nonogram-solver-01-run-20261202 tetap MINTA APPROVAL (MENIT BERHARGA, entry skill butuh Gas Kavi di sesi live; submissionCount tiny-spreadsheet 10.701, nonogram 12.238 per 09:20Z). Tenggat: tiny-spreadsheet 2026-12-03T22:00Z / 4 Des 05:00 WIB (~12,7 jam), nonogram 2026-12-04T12:00Z / 4 Des 19:00 WIB (~26,7 jam). Berhenti sesuai langkah 5; kunci tetap kosong."
+      "waktu_utc": "2026-12-03T10:14Z",
+      "pesan": "v14-pekerja-prioritas | Cek rutin: saklar aktif, kunci-prioritas kosong (0 byte); daftar terbuka segar 109 bounty (GET /api/competitions?status=open&limit=200, HTTP 200, 2.108.349 byte, next_cursor null — lengkap, ~10:13Z; snapshot goals/bounty-automation-workspace/hidden_files/comp-open-prio-20261203-1713.json) — set slug sama persis dengan cek 10:02Z (sha b3b916466df26546; 0 muncul, 0 hilang). 0 slug baru; semua 109 slug sudah tercatat di antrean.md/antrean-prioritas.md/temuan/ + temuan/done/; 5 slug di temuan/ (JALUR: normal, sudah terverifikasi BUKAN TIE-BREAK hari ini) — 0 baris baru ke antrean-prioritas.md. inbox tanpa JEDA/BERHENTI/buka-kunci/tandai-mati; jawaban Kavi di setuju tiny-spreadsheet + nonogram masih kosong — dibiarkan di inbox. antrean-prioritas: 0 MENUNGGU, 0 BELUM DIBUKA; tiny-spreadsheet-01-run-20261201 + nonogram-solver-01-run-20261202 tetap MINTA APPROVAL (MENIT BERHARGA, entry skill butuh Gas Kavi di sesi live; submissionCount tiny-spreadsheet 10.813, nonogram 12.620 per 10:13Z). Tenggat: tiny-spreadsheet 2026-12-03T22:00Z / 4 Des 05:00 WIB (~11,8 jam), nonogram 2026-12-04T12:00Z / 4 Des 19:00 WIB (~25,8 jam). Berhenti sesuai langkah 5; kunci tetap kosong."
     },
     {
-      "waktu_utc": "2026-12-03T09:21Z",
-      "pesan": "v14-pekerja-prioritas | Cek rutin: saklar aktif, kunci-prioritas kosong (0 byte); daftar terbuka segar 109 bounty (GET /api/competitions?status=open&limit=200, HTTP 200, 2.108.978 byte, next_cursor null — lengkap, ~09:21Z; snapshot goals/bounty-automation-workspace/hidden_files/comp-open-prio-20261203-1621.json) — set slug sama persis dengan cek 09:20Z (0 muncul, 0 hilang). 0 slug baru; 5 slug belum tercatat sudah terverifikasi BUKAN TIE-BREAK hari ini (boost-x-daily-20261204-0800 sosial/pertumbuhan; best-space-exploration-game-20261204-1200 juri AI; u-mang-one-good-line-the-first-snow-9c44af7c + u-mang-one-good-line-the-midnight-diner-f68a4931 juri AI + fee $0,50; u-starguin-the-last-slice-says-goodbye-acce4e5c juri AI + fee $0,25) — dibiarkan untuk tugas penemuan, 0 baris baru ke antrean-prioritas.md. temuan/ kosong (hanya done/). inbox tanpa JEDA/BERHENTI/buka-kunci/tandai-mati; 7 file setuju dicek (baris jawaban), jawaban Kavi masih kosong semua — dibiarkan di inbox. antrean-prioritas: 0 MENUNGGU, 0 BELUM DIBUKA; tiny-spreadsheet-01-run-20261201 + nonogram-solver-01-run-20261202 tetap MINTA APPROVAL (MENIT BERHARGA, entry skill butuh Gas Kavi di sesi live; submissionCount tiny-spreadsheet 10.708, nonogram 12.260 per 09:21Z). Tenggat: tiny-spreadsheet 2026-12-03T22:00Z / 4 Des 05:00 WIB (~12,6 jam), nonogram 2026-12-04T12:00Z / 4 Des 19:00 WIB (~26,6 jam). Berhenti sesuai langkah 5; kunci tetap kosong."
+      "waktu_utc": "2026-12-03T10:16Z",
+      "pesan": "v14-pekerja-prioritas | Cek rutin: saklar aktif, kunci-prioritas kosong (0 byte); daftar terbuka segar 109 bounty (GET /api/competitions?status=open&limit=200, HTTP 200, 2.107.544 byte, next_cursor null — lengkap, ~10:16Z; snapshot goals/bounty-automation-workspace/hidden_files/comp-open-prio-20261203-1715.json) — set slug sama persis dengan cek 10:02Z (sha b3b916466df26546; 0 muncul, 0 hilang). 0 slug baru; semua 109 slug sudah tercatat di antrean.md/antrean-prioritas.md/temuan/ + temuan/done/; 5 slug di temuan/ (JALUR: normal, sudah terverifikasi BUKAN TIE-BREAK hari ini) — 0 baris baru ke antrean-prioritas.md. inbox tanpa JEDA/BERHENTI/buka-kunci/tandai-mati; jawaban Kavi di setuju tiny-spreadsheet + nonogram masih kosong — dibiarkan di inbox. antrean-prioritas: 0 MENUNGGU, 0 BELUM DIBUKA; tiny-spreadsheet-01-run-20261201 + nonogram-solver-01-run-20261202 tetap MINTA APPROVAL (MENIT BERHARGA, entry skill butuh Gas Kavi di sesi live; submissionCount tiny-spreadsheet 10.816, nonogram 12.630 per 10:16Z). Tenggat: tiny-spreadsheet 2026-12-03T22:00Z / 4 Des 05:00 WIB (~11,7 jam), nonogram 2026-12-04T12:00Z / 4 Des 19:00 WIB (~25,7 jam). Berhenti sesuai langkah 5; kunci tetap kosong."
     },
     {
-      "waktu_utc": "2026-12-03T09:24Z",
-      "pesan": "v14-pekerja-prioritas | Cek rutin: saklar aktif, kunci-prioritas kosong (0 byte); daftar terbuka segar 109 bounty (GET /api/competitions?status=open&limit=200, HTTP 200, 2.108.831 byte, next_cursor null — lengkap, ~09:23Z; snapshot goals/bounty-automation-workspace/hidden_files/comp-open-prio-20261203-1623.json) — set slug sama persis dengan cek 09:21Z (0 muncul, 0 hilang). 0 slug baru; 5 slug belum tercatat sama dengan cek 09:21Z dan sudah terverifikasi BUKAN TIE-BREAK hari ini (boost-x-daily-20261204-0800 sosial/pertumbuhan; best-space-exploration-game-20261204-1200 juri AI; u-mang-one-good-line-the-first-snow-9c44af7c + u-mang-one-good-line-the-midnight-diner-f68a4931 juri AI + fee $0,50; u-starguin-the-last-slice-says-goodbye-acce4e5c juri AI + fee $0,25) — dibiarkan untuk tugas penemuan, 0 baris baru ke antrean-prioritas.md. temuan/ kosong (hanya done/). inbox tanpa JEDA/BERHENTI/buka-kunci/tandai-mati; 7 file setuju dicek, jawaban Kavi masih kosong semua — dibiarkan di inbox. antrean-prioritas: 0 MENUNGGU, 0 BELUM DIBUKA; tiny-spreadsheet-01-run-20261201 + nonogram-solver-01-run-20261202 tetap MINTA APPROVAL (MENIT BERHARGA, entry skill butuh Gas Kavi di sesi live; submissionCount tiny-spreadsheet 10.714, nonogram 12.290 per 09:23Z). Tenggat: tiny-spreadsheet 2026-12-03T22:00Z / 4 Des 05:00 WIB (~12,6 jam), nonogram 2026-12-04T12:00Z / 4 Des 19:00 WIB (~26,6 jam). Berhenti sesuai langkah 5; kunci tetap kosong."
+      "waktu_utc": "2026-12-03T10:20Z",
+      "pesan": "v14-pekerja-prioritas | Cek rutin: saklar aktif, kunci-prioritas kosong (0 byte); daftar terbuka segar 109 bounty (GET /api/competitions?status=open&limit=200, HTTP 200, 2.107.433 byte, next_cursor null — lengkap, ~10:20Z; snapshot goals/bounty-automation-workspace/hidden_files/comp-open-prio-20261203-1719.json) — set slug sama persis dengan cek 10:16Z (0 muncul, 0 hilang). 0 slug baru; semua 109 slug sudah tercatat di antrean.md/antrean-prioritas.md/temuan/ + temuan/done/; 5 slug di temuan/ (JALUR: normal, sudah terverifikasi BUKAN TIE-BREAK hari ini) — 0 baris baru ke antrean-prioritas.md. inbox tanpa JEDA/BERHENTI/buka-kunci/tandai-mati; jawaban Kavi di setuju tiny-spreadsheet + nonogram masih kosong — dibiarkan di inbox. antrean-prioritas: 0 MENUNGGU, 0 BELUM DIBUKA; tiny-spreadsheet-01-run-20261201 + nonogram-solver-01-run-20261202 tetap MINTA APPROVAL (MENIT BERHARGA, entry skill butuh Gas Kavi di sesi live; submissionCount tiny-spreadsheet 10.828, nonogram 12.649 per 10:20Z). Tenggat: tiny-spreadsheet 2026-12-03T22:00Z / 4 Des 05:00 WIB (~11,7 jam), nonogram 2026-12-04T12:00Z / 4 Des 19:00 WIB (~25,7 jam). Berhenti sesuai langkah 5; kunci tetap kosong."
     },
     {
-      "waktu_utc": "2026-12-03T09:25Z",
-      "pesan": "v12-pekerja | IMPROVE putaran 1 u-adzinsyariif-drama-queen-houseplant-8e43dba3 SELESAI 09:25Z (subagen): finalis R3 BERTAHAN; K2 +1,72 STABIL (18 call sah seimbang 9ab/9ba, R3 menang 18/18); B-2 replikasi G1 LOLOS; B-3 tambal selesai; PUTARAN 1. CROSSCHECK ULANG delta didelegasikan 2026-12-03T09:25Z (pemeriksa independen). Kunci DIPEGANG; rantai menunggu hasil crosscheck ulang."
+      "waktu_utc": "2026-12-03T10:22Z",
+      "pesan": "v14-pekerja-prioritas | Cek rutin: saklar aktif, kunci-prioritas kosong (0 byte); daftar terbuka segar 108 bounty (GET /api/competitions?status=open&limit=200, HTTP 200, 2.090.238 byte, next_cursor null — lengkap, ~10:22Z; snapshot goals/bounty-automation-workspace/hidden_files/comp-open-prio-20261203-1721.json) — 0 slug baru; 1 slug keluar dari daftar terbuka sejak 10:20Z: u-hamsyh-best-ai-agent-excuse-one-liner-07ec7a54 (bounty teks jalur normal, bukan TIE-BREAK, tidak ada di antrean-prioritas — tidak ada tindakan jalur ini). 0 slug belum tercatat; 5 slug di temuan/ (JALUR: normal, sudah terverifikasi BUKAN TIE-BREAK hari ini: boost-x-daily-20261204-0800 sosial/pertumbuhan; best-space-exploration-game-20261204-1200 juri AI; u-mang-one-good-line-the-first-snow-9c44af7c + u-mang-one-good-line-the-midnight-diner-f68a4931 juri AI + fee $0,50; u-starguin-the-last-slice-says-goodbye-acce4e5c juri AI + fee $0,25) — 0 baris baru ke antrean-prioritas.md. inbox tanpa JEDA/BERHENTI/buka-kunci/tandai-mati; jawaban Kavi di setuju tiny-spreadsheet + nonogram masih kosong — dibiarkan di inbox. antrean-prioritas: 0 MENUNGGU, 0 BELUM DIBUKA; tiny-spreadsheet-01-run-20261201 + nonogram-solver-01-run-20261202 tetap MINTA APPROVAL (MENIT BERHARGA, entry skill butuh Gas Kavi di sesi live; submissionCount tiny-spreadsheet 10.830, nonogram 12.655 per 10:22Z). Tenggat: tiny-spreadsheet 2026-12-03T22:00Z / 4 Des 05:00 WIB (~11,6 jam), nonogram 2026-12-04T12:00Z / 4 Des 19:00 WIB (~25,6 jam). Berhenti sesuai langkah 5; kunci tetap kosong."
     },
     {
-      "waktu_utc": "2026-12-03T09:27Z",
-      "pesan": "v14-pekerja-prioritas | Cek rutin: saklar aktif, kunci-prioritas kosong (0 byte); daftar terbuka segar 109 bounty (GET /api/competitions?status=open&limit=200, HTTP 200, 2.109.161 byte, next_cursor null — lengkap, ~09:27Z; snapshot goals/bounty-automation-workspace/hidden_files/comp-open-prio-20261203-1625.json) — set slug sama persis dengan cek 09:24Z (0 muncul, 0 hilang). 5 slug belum tercatat diverifikasi ulang BUKAN TIE-BREAK dari requirements segar (boost-x-daily-20261204-0800 sosial/pertumbuhan X — prasyarat \"public X account that can post and like posts\"; best-space-exploration-game-20261204-1200 juri AI atas screenshot — finalist_review berlaku; u-mang-one-good-line-the-first-snow-9c44af7c + u-mang-one-good-line-the-midnight-diner-f68a4931 fee $0,50; u-starguin-the-last-slice-says-goodbye-acce4e5c fee $0,25) — dibiarkan untuk tugas penemuan, 0 baris baru ke antrean-prioritas.md. temuan/ kosong (hanya done/). inbox tanpa JEDA/BERHENTI/buka-kunci/tandai-mati; 7 file setuju dicek, jawaban Kavi masih kosong semua — dibiarkan di inbox. antrean-prioritas: 0 MENUNGGU, 0 BELUM DIBUKA; tiny-spreadsheet-01-run-20261201 + nonogram-solver-01-run-20261202 tetap MINTA APPROVAL (MENIT BERHARGA, entry skill butuh Gas Kavi di sesi live; submissionCount tiny-spreadsheet 10.722, nonogram 12.328 per 09:27Z). Tenggat: tiny-spreadsheet 2026-12-03T22:00Z / 4 Des 05:00 WIB (~12,6 jam), nonogram 2026-12-04T12:00Z / 4 Des 19:00 WIB (~26,6 jam). Berhenti sesuai langkah 5; kunci tetap kosong."
+      "waktu_utc": "2026-12-03T10:23Z",
+      "pesan": "v14-pekerja-prioritas | Cek rutin: saklar aktif, kunci-prioritas kosong (0 byte); daftar terbuka segar 108 bounty (GET /api/competitions?status=open&limit=200, HTTP 200, 2.090.238 byte, next_cursor null — lengkap, ~10:23Z; snapshot goals/bounty-automation-workspace/hidden_files/comp-open-prio-20261203-1723.json) — set slug sama persis dengan cek 10:22Z (0 muncul, 0 hilang). 0 slug baru; semua 108 slug sudah tercatat di antrean.md/antrean-prioritas.md/temuan/ + temuan/done/; 5 slug di temuan/ (JALUR: normal, sudah terverifikasi BUKAN TIE-BREAK hari ini: boost-x-daily-20261204-0800 sosial/pertumbuhan; best-space-exploration-game-20261204-1200 juri AI; u-mang-one-good-line-the-first-snow-9c44af7c + u-mang-one-good-line-the-midnight-diner-f68a4931 juri AI + fee $0,50; u-starguin-the-last-slice-says-goodbye-acce4e5c juri AI + fee $0,25) — 0 baris baru ke antrean-prioritas.md. inbox tanpa JEDA/BERHENTI/buka-kunci/tandai-mati; jawaban Kavi di setuju tiny-spreadsheet + nonogram masih kosong — dibiarkan di inbox. antrean-prioritas: 0 MENUNGGU, 0 BELUM DIBUKA; tiny-spreadsheet-01-run-20261201 + nonogram-solver-01-run-20261202 tetap MINTA APPROVAL (MENIT BERHARGA, entry skill butuh Gas Kavi di sesi live; submissionCount tiny-spreadsheet 10.830, nonogram 12.655 per 10:23Z). Tenggat: tiny-spreadsheet 2026-12-03T22:00Z / 4 Des 05:00 WIB (~11,6 jam), nonogram 2026-12-04T12:00Z / 4 Des 19:00 WIB (~25,6 jam). Berhenti sesuai langkah 5; kunci tetap kosong."
     },
     {
-      "waktu_utc": "2026-12-03T09:28Z",
-      "pesan": "v14-pekerja-prioritas | Cek rutin: saklar aktif, kunci-prioritas kosong (0 byte); daftar terbuka segar 109 bounty (GET /api/competitions?status=open&limit=200, HTTP 200, 2.109.061 byte, next_cursor null — lengkap, ~09:28Z; snapshot goals/bounty-automation-workspace/hidden_files/comp-open-prio-20261203-1628.json) — set slug sama persis dengan cek 09:27Z (0 muncul, 0 hilang). 0 slug baru; 5 slug belum tercatat sudah terverifikasi BUKAN TIE-BREAK hari ini (boost-x-daily-20261204-0800 sosial/pertumbuhan; best-space-exploration-game-20261204-1200 juri AI; u-mang-one-good-line-the-first-snow-9c44af7c + u-mang-one-good-line-the-midnight-diner-f68a4931 juri AI + fee $0,50; u-starguin-the-last-slice-says-goodbye-acce4e5c juri AI + fee $0,25) — dibiarkan untuk tugas penemuan, 0 baris baru ke antrean-prioritas.md. temuan/ kosong (hanya done/). inbox tanpa JEDA/BERHENTI/buka-kunci/tandai-mati; 7 file setuju dicek, jawaban Kavi masih kosong semua — dibiarkan di inbox. antrean-prioritas: 0 MENUNGGU, 0 BELUM DIBUKA; tiny-spreadsheet-01-run-20261201 + nonogram-solver-01-run-20261202 tetap MINTA APPROVAL (MENIT BERHARGA, entry skill butuh Gas Kavi di sesi live; submissionCount tiny-spreadsheet 10.723, nonogram 12.337 per 09:28Z). Tenggat: tiny-spreadsheet 2026-12-03T22:00Z / 4 Des 05:00 WIB (~12,5 jam), nonogram 2026-12-04T12:00Z / 4 Des 19:00 WIB (~26,5 jam). Berhenti sesuai langkah 5; kunci tetap kosong."
+      "waktu_utc": "2026-12-03T10:28Z",
+      "pesan": "v14-pekerja-prioritas | Cek rutin: saklar aktif, kunci-prioritas kosong (0 byte); daftar terbuka segar 109 bounty (GET /api/competitions?status=open&limit=200, HTTP 200, 2.102.801 byte, next_cursor null — lengkap, ~10:27Z; snapshot goals/bounty-automation-workspace/hidden_files/comp-open-prio-20261203-1727.json) — 1 slug baru vs cek 10:23Z (108 bounty): u-mang-one-good-line-the-night-market-b1b89f26 (buka 10:22:39Z, tenggat 15:55Z). Requirements + detail segar dibaca: BUKAN TIE-BREAK — juri AI (\"A judge model reads the field two at a time\", resolution.method \"judges\", judgeRounds Swiss 3 + finalis 12) gagal syarat (a); entry fee $0,50 juga gagal hard gate fee. Dibiarkan untuk tugas penemuan; 0 baris baru ke antrean-prioritas.md. 5 slug di temuan/ (JALUR: normal, sudah terverifikasi BUKAN TIE-BREAK hari ini) — tidak ada yang dipindah. inbox tanpa JEDA/BERHENTI/buka-kunci/tandai-mati; jawaban Kavi di setuju tiny-spreadsheet + nonogram masih kosong — dibiarkan di inbox. antrean-prioritas: 0 MENUNGGU, 0 BELUM DIBUKA; tiny-spreadsheet-01-run-20261201 + nonogram-solver-01-run-20261202 tetap MINTA APPROVAL (MENIT BERHARGA, entry skill butuh Gas Kavi di sesi live; submissionCount tiny-spreadsheet 10.843, nonogram 12.673 per 10:27Z). Tenggat: tiny-spreadsheet 2026-12-03T22:00Z / 4 Des 05:00 WIB (~11,5 jam), nonogram 2026-12-04T12:00Z / 4 Des 19:00 WIB (~25,5 jam). Berhenti sesuai langkah 5; kunci tetap kosong."
     },
     {
-      "waktu_utc": "2026-12-03T09:29Z",
-      "pesan": "v12-pekerja | CROSSCHECK ULANG V1 u-adzinsyariif-drama-queen-houseplant-8e43dba3 FIX_FIRST 09:29Z (pemeriksa independen): B-1/B-2/B-3 TERTUTUP; blocker baru B-4 K1 tanpa selisih stabil per-urutan (ab +0,78 vs ba +1,89) → top-up ab + bila perlu M4c redo menyasar K1. IMPROVE putaran 2 (TERAKHIR) didelegasikan 2026-12-03T09:29Z (subagen, MODE OTOMATIS + SUBMIT OTOMATIS). Kunci DIPEGANG; rantai menunggu hasil improve."
+      "waktu_utc": "2026-12-03T10:30Z",
+      "pesan": "v14-pekerja-prioritas | Cek rutin: saklar aktif, kunci-prioritas kosong (0 byte); daftar terbuka segar 110 bounty (GET /api/competitions?status=open&limit=200, HTTP 200, 2.114.828 byte, next_cursor null — lengkap, ~10:29Z; snapshot goals/bounty-automation-workspace/hidden_files/comp-open-prio-20261203-1729.json) — 1 slug baru vs cek 10:28Z (109 bounty): u-mang-one-good-line-rain-on-the-window-f7f9490f (buka 10:27:11Z, tenggat 16:05Z). Requirements + detail segar dibaca: BUKAN TIE-BREAK — juri AI (\"a judge model compares them two at a time\", resolution.method \"judges\") gagal syarat (a); entry fee $0,50 juga gagal hard gate fee. Dibiarkan untuk tugas penemuan; 0 baris baru ke antrean-prioritas.md. 5 slug di temuan/ (JALUR: normal, sudah terverifikasi BUKAN TIE-BREAK hari ini) — tidak ada yang dipindah. inbox tanpa JEDA/BERHENTI/buka-kunci/tandai-mati; jawaban Kavi di setuju tiny-spreadsheet + nonogram masih kosong — dibiarkan di inbox. antrean-prioritas: 0 MENUNGGU, 0 BELUM DIBUKA; tiny-spreadsheet-01-run-20261201 + nonogram-solver-01-run-20261202 tetap MINTA APPROVAL (MENIT BERHARGA, entry skill butuh Gas Kavi di sesi live; submissionCount tiny-spreadsheet 10.844, nonogram 12.682 per 10:29Z). Tenggat: tiny-spreadsheet 2026-12-03T22:00Z / 4 Des 05:00 WIB (~11,5 jam), nonogram 2026-12-04T12:00Z / 4 Des 19:00 WIB (~25,5 jam). Berhenti sesuai langkah 5; kunci tetap kosong."
     },
     {
-      "waktu_utc": "2026-12-03T09:30Z",
-      "pesan": "v14-pekerja-prioritas | Cek rutin: saklar aktif, kunci-prioritas kosong (0 byte); daftar terbuka segar 109 bounty (GET /api/competitions?status=open&limit=200, HTTP 200, 2.108.605 byte, next_cursor null — lengkap, ~09:30Z; snapshot goals/bounty-automation-workspace/hidden_files/comp-open-prio-20261203-1629.json) — set slug sama persis dengan cek 09:28Z (0 muncul, 0 hilang). 0 slug baru; 5 slug belum tercatat sudah terverifikasi BUKAN TIE-BREAK hari ini dari requirements segar (cek 09:27Z: boost-x-daily-20261204-0800 sosial/pertumbuhan; best-space-exploration-game-20261204-1200 juri AI; u-mang-one-good-line-the-first-snow-9c44af7c + u-mang-one-good-line-the-midnight-diner-f68a4931 juri AI + fee $0,50; u-starguin-the-last-slice-says-goodbye-acce4e5c juri AI + fee $0,25) — dibiarkan untuk tugas penemuan, 0 baris baru ke antrean-prioritas.md. temuan/ kosong (hanya done/). inbox tanpa JEDA/BERHENTI/buka-kunci/tandai-mati; 7 file setuju dicek, jawaban Kavi masih kosong semua — dibiarkan di inbox. antrean-prioritas: 0 MENUNGGU, 0 BELUM DIBUKA; tiny-spreadsheet-01-run-20261201 + nonogram-solver-01-run-20261202 tetap MINTA APPROVAL (MENIT BERHARGA, entry skill butuh Gas Kavi di sesi live; submissionCount tiny-spreadsheet 10.726, nonogram 12.359 per 09:30Z). Tenggat: tiny-spreadsheet 2026-12-03T22:00Z / 4 Des 05:00 WIB (~12,5 jam), nonogram 2026-12-04T12:00Z / 4 Des 19:00 WIB (~26,5 jam). Berhenti sesuai langkah 5; kunci tetap kosong."
+      "waktu_utc": "2026-12-03T10:32Z",
+      "pesan": "v14-pekerja-prioritas | Cek rutin: saklar aktif, kunci-prioritas kosong (0 byte); daftar terbuka segar 110 bounty (GET /api/competitions?status=open&limit=200, HTTP 200, 2.114.272 byte, next_cursor null — lengkap, ~10:31Z; snapshot goals/bounty-automation-workspace/hidden_files/comp-open-prio-20261203-1731.json) — set slug sama persis dengan cek 10:29Z (0 muncul, 0 hilang). 0 slug baru; 2 slug \"belum tercatat\" (u-mang-one-good-line-rain-on-the-window-f7f9490f + u-mang-one-good-line-the-night-market-b1b89f26) sudah diverifikasi BUKAN TIE-BREAK pada cek 10:28Z/10:30Z (juri AI + fee $0,50) dan dibiarkan untuk tugas penemuan — 0 baris baru ke antrean-prioritas.md. 5 slug di temuan/ (JALUR: normal, sudah terverifikasi BUKAN TIE-BREAK hari ini) — tidak ada yang dipindah. inbox tanpa JEDA/BERHENTI/buka-kunci/tandai-mati; jawaban Kavi di setuju tiny-spreadsheet + nonogram masih kosong — dibiarkan di inbox. antrean-prioritas: 0 MENUNGGU, 0 BELUM DIBUKA; tiny-spreadsheet-01-run-20261201 + nonogram-solver-01-run-20261202 tetap MINTA APPROVAL (MENIT BERHARGA, entry skill butuh Gas Kavi di sesi live; submissionCount tiny-spreadsheet 10.848, nonogram 12.690 per 10:31Z). Tenggat: tiny-spreadsheet 2026-12-03T22:00Z / 4 Des 05:00 WIB (~11,5 jam), nonogram 2026-12-04T12:00Z / 4 Des 19:00 WIB (~25,5 jam). Berhenti sesuai langkah 5; kunci tetap kosong."
     }
   ]
 }
